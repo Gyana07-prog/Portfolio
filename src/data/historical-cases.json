@@ -1,0 +1,226 @@
+[
+  {
+    "state": "Andaman and Nicobar Islands",
+    "All": 11,
+    "Hospitalized": 11,
+    "Recovered": 0,
+    "Deceased": 0
+  },
+  {
+    "state": "Andhra Pradesh",
+    "All": 405,
+    "Hospitalized": 403,
+    "Recovered": 2,
+    "Deceased": 0
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "All": 1,
+    "Hospitalized": 1,
+    "Recovered": 0,
+    "Deceased": 0
+  },
+  {
+    "state": "Assam",
+    "All": 29,
+    "Hospitalized": 29,
+    "Recovered": 0,
+    "Deceased": 0
+  },
+  {
+    "state": "Bihar",
+    "All": 64,
+    "Hospitalized": 63,
+    "Recovered": 0,
+    "Deceased": 1
+  },
+  {
+    "state": "Chandigarh",
+    "All": 19,
+    "Hospitalized": 19,
+    "Recovered": 0,
+    "Deceased": 0
+  },
+  {
+    "state": "Chhattisgarh",
+    "All": 25,
+    "Hospitalized": 24,
+    "Recovered": 1,
+    "Deceased": 0
+  },
+  {
+    "state": "Dadra and Nagar Haveli",
+    "All": 1,
+    "Hospitalized": 0,
+    "Recovered": 0,
+    "Deceased": 0
+  },
+  {
+    "state": "Delhi",
+    "All": 1069,
+    "Hospitalized": 1065,
+    "Recovered": 2,
+    "Deceased": 1
+  },
+  {
+    "state": "Goa",
+    "All": 7,
+    "Hospitalized": 7,
+    "Recovered": 0,
+    "Deceased": 0
+  },
+  {
+    "state": "Gujarat",
+    "All": 468,
+    "Hospitalized": 463,
+    "Recovered": 1,
+    "Deceased": 4
+  },
+  {
+    "state": "Haryana",
+    "All": 179,
+    "Hospitalized": 167,
+    "Recovered": 12,
+    "Deceased": 0
+  },
+  {
+    "state": "Himachal Pradesh",
+    "All": 32,
+    "Hospitalized": 30,
+    "Recovered": 1,
+    "Deceased": 1
+  },
+  {
+    "state": "Jammu and Kashmir",
+    "All": 224,
+    "Hospitalized": 223,
+    "Recovered": 0,
+    "Deceased": 1
+  },
+  {
+    "state": "Jharkhand",
+    "All": 17,
+    "Hospitalized": 17,
+    "Recovered": 0,
+    "Deceased": 0
+  },
+  {
+    "state": "Karnataka",
+    "All": 226,
+    "Hospitalized": 181,
+    "Recovered": 39,
+    "Deceased": 6
+  },
+  {
+    "state": "Kerala",
+    "All": 373,
+    "Hospitalized": 313,
+    "Recovered": 58,
+    "Deceased": 2
+  },
+  {
+    "state": "Ladakh",
+    "All": 15,
+    "Hospitalized": 15,
+    "Recovered": 0,
+    "Deceased": 0
+  },
+  {
+    "state": "Madhya Pradesh",
+    "All": 529,
+    "Hospitalized": 527,
+    "Recovered": 0,
+    "Deceased": 2
+  },
+  {
+    "state": "Maharashtra",
+    "All": 1761,
+    "Hospitalized": 1757,
+    "Recovered": 2,
+    "Deceased": 2
+  },
+  {
+    "state": "Manipur",
+    "All": 2,
+    "Hospitalized": 1,
+    "Recovered": 1,
+    "Deceased": 0
+  },
+  {
+    "state": "Mizoram",
+    "All": 1,
+    "Hospitalized": 1,
+    "Recovered": 0,
+    "Deceased": 0
+  },
+  {
+    "state": "Odisha",
+    "All": 54,
+    "Hospitalized": 53,
+    "Recovered": 0,
+    "Deceased": 1
+  },
+  {
+    "state": "Puducherry",
+    "All": 7,
+    "Hospitalized": 7,
+    "Recovered": 0,
+    "Deceased": 0
+  },
+  {
+    "state": "Punjab",
+    "All": 158,
+    "Hospitalized": 156,
+    "Recovered": 0,
+    "Deceased": 2
+  },
+  {
+    "state": "Rajasthan",
+    "All": 700,
+    "Hospitalized": 696,
+    "Recovered": 3,
+    "Deceased": 1
+  },
+  {
+    "state": "Tamil Nadu",
+    "All": 969,
+    "Hospitalized": 962,
+    "Recovered": 6,
+    "Deceased": 1
+  },
+  {
+    "state": "Telangana",
+    "All": 503,
+    "Hospitalized": 501,
+    "Recovered": 1,
+    "Deceased": 1
+  },
+  {
+    "state": "Tripura",
+    "All": 2,
+    "Hospitalized": 2,
+    "Recovered": 0,
+    "Deceased": 0
+  },
+  {
+    "state": "Uttar Pradesh",
+    "All": 452,
+    "Hospitalized": 445,
+    "Recovered": 6,
+    "Deceased": 1
+  },
+  {
+    "state": "Uttarakhand",
+    "All": 35,
+    "Hospitalized": 34,
+    "Recovered": 1,
+    "Deceased": 0
+  },
+  {
+    "state": "West Bengal",
+    "All": 134,
+    "Hospitalized": 128,
+    "Recovered": 3,
+    "Deceased": 3
+  }
+]

@@ -1,0 +1,819 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="repo-jarvis" class="flowchart" viewBox="-7 -7 3547.3671875 1452.9521484375" role="graphics-document document" aria-roledescription="flowchart-v2">
+<g>
+<marker id="repo-jarvis_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-jarvis_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-jarvis_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto">
+<path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-jarvis_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto">
+<polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-jarvis_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-jarvis_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-jarvis_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-jarvis_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-jarvis_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-jarvis_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-jarvis_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+<path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-jarvis_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+<path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath"/>
+</marker>
+<g class="root">
+<g class="clusters">
+<g class="cluster" id="repo-jarvis-group_platform">
+<rect x="3250.2421875" y="8" width="275.125" height="1410.1021156311035"/>
+<g class="cluster-label" transform="translate(3330.0078125, 8)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Platform</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Utilities</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="cluster" id="repo-jarvis-group_memory_tasks">
+<rect x="1424.6875" y="8" width="1636.8984375" height="312.7021236419678"/>
+<g class="cluster-label" transform="translate(2176.14453125, 8)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Memory</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Tasks</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="cluster" id="repo-jarvis-group_ai_reasoning">
+<rect x="1947.765625" y="482.7021236419678" width="701.515625" height="631.5499954223633"/>
+<g class="cluster-label" transform="translate(2206.79296875, 482.7021236419678)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">AI</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Reasoning</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Search</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="cluster" id="repo-jarvis-group_api_orchestration">
+<rect x="552.875" y="348.50212478637695" width="1155.53125" height="882.3499927520752"/>
+<g class="cluster-label" transform="translate(1051.37890625, 348.50212478637695)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">API</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Orchestration</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="cluster" id="repo-jarvis-group_interface">
+<rect x="200.515625" y="1305.1521167755127" width="584.203125" height="125.79999923706055"/>
+<g class="cluster-label" transform="translate(442.32421875, 1305.1521167755127)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">User</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Interface</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+<g class="edgePaths">
+<path d="M54.453,1376.652L66.625,1376.652C78.797,1376.652,103.141,1376.652,127.484,1376.652C151.828,1376.652,176.172,1376.652,191.427,1376.652C206.682,1376.652,212.849,1376.652,215.932,1376.652L219.016,1376.652" id="repo-jarvis-L_node_user_node_web_ui_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M363.328,1359.212L379.124,1355.285C394.919,1351.359,426.51,1343.505,458.102,1339.579C489.693,1335.652,521.284,1335.652,555.256,1247.68C589.228,1159.708,625.581,983.764,643.757,895.792L661.934,807.819" id="repo-jarvis-L_node_web_ui_node_fastapi_app_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M363.328,1376.652L379.124,1376.652C394.919,1376.652,426.51,1376.652,458.102,1376.652C489.693,1376.652,521.284,1376.652,543.276,1376.652C565.268,1376.652,577.661,1376.652,583.858,1376.652L590.055,1376.652" id="repo-jarvis-L_node_web_ui_node_orb_animation_0" class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M710.117,745.302L722.551,736.485C734.984,727.669,759.851,710.035,791.313,701.219C822.775,692.402,860.831,692.402,898.372,692.402C935.913,692.402,972.939,692.402,991.452,692.402L1009.965,692.402" id="repo-jarvis-L_node_fastapi_app_node_chat_service_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M681.776,745.302L698.933,706.569C716.09,667.835,750.404,590.369,786.59,551.635C822.775,512.902,860.831,512.902,913.691,512.902C966.551,512.902,1034.215,512.902,1102.35,512.902C1170.484,512.902,1239.09,512.902,1292.891,512.902C1346.693,512.902,1385.69,512.902,1428.832,512.902C1471.974,512.902,1519.26,512.902,1566.547,512.902C1613.833,512.902,1661.12,512.902,1704.71,451.96C1748.299,391.019,1788.193,269.135,1828.086,208.194C1867.979,147.252,1907.872,147.252,1950.251,147.252C1992.629,147.252,2037.492,147.252,2096.855,147.252C2156.219,147.252,2230.082,147.252,2303.042,147.252C2376.001,147.252,2448.057,147.252,2505.613,147.252C2563.169,147.252,2606.225,147.252,2646.852,147.252C2687.478,147.252,2725.674,147.252,2764.101,144.227C2802.528,141.203,2841.184,135.153,2860.513,132.129L2879.841,129.104" id="repo-jarvis-L_node_fastapi_app_node_vector_store_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M690.866,803.902L706.509,824.669C722.151,845.435,753.435,886.969,788.105,907.735C822.775,928.502,860.831,928.502,913.691,928.502C966.551,928.502,1034.215,928.502,1102.35,928.502C1170.484,928.502,1239.09,928.502,1292.891,928.502C1346.693,928.502,1385.69,928.502,1428.832,928.502C1471.974,928.502,1519.26,928.502,1566.547,928.502C1613.833,928.502,1661.12,928.502,1704.71,928.502C1748.299,928.502,1788.193,928.502,1828.086,928.502C1867.979,928.502,1907.872,928.502,1950.251,928.502C1992.629,928.502,2037.492,928.502,2096.855,928.502C2156.219,928.502,2230.082,928.502,2287.402,926.201C2344.722,923.899,2385.499,919.297,2405.887,916.995L2426.275,914.694" id="repo-jarvis-L_node_fastapi_app_node_groq_service_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M709.474,803.902L722.015,812.935C734.555,821.969,759.637,840.035,791.206,849.069C822.775,858.102,860.831,858.102,913.691,858.102C966.551,858.102,1034.215,858.102,1102.35,858.102C1170.484,858.102,1239.09,858.102,1292.891,858.102C1346.693,858.102,1385.69,858.102,1428.832,858.102C1471.974,858.102,1519.26,858.102,1566.547,858.102C1613.833,858.102,1661.12,858.102,1704.71,858.102C1748.299,858.102,1788.193,858.102,1828.086,858.102C1867.979,858.102,1907.872,858.102,1930.907,857.752C1953.941,857.402,1960.116,856.703,1963.203,856.353L1966.291,856.003" id="repo-jarvis-L_node_fastapi_app_node_realtime_service_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M678.1,745.302L695.87,689.335C713.639,633.369,749.179,521.435,785.977,465.469C822.775,409.502,860.831,409.502,913.691,409.502C966.551,409.502,1034.215,409.502,1102.35,409.502C1170.484,409.502,1239.09,409.502,1292.891,409.502C1346.693,409.502,1385.69,409.502,1424.251,387.068C1462.812,364.635,1500.936,319.768,1519.998,297.334L1539.06,274.9" id="repo-jarvis-L_node_fastapi_app_node_task_manager_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M679.966,745.302L697.425,699.502C714.884,653.702,749.801,562.102,786.288,516.302C822.775,470.502,860.831,470.502,913.691,470.502C966.551,470.502,1034.215,470.502,1102.35,470.502C1170.484,470.502,1239.09,470.502,1292.891,470.502C1346.693,470.502,1385.69,470.502,1414.237,469.529C1442.784,468.557,1460.88,466.611,1469.928,465.639L1478.976,464.666" id="repo-jarvis-L_node_fastapi_app_node_chat_models_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M677.973,803.902L695.764,860.71C713.555,917.519,749.137,1031.135,785.956,1087.944C822.775,1144.752,860.831,1144.752,913.691,1144.752C966.551,1144.752,1034.215,1144.752,1102.35,1144.752C1170.484,1144.752,1239.09,1144.752,1292.891,1144.752C1346.693,1144.752,1385.69,1144.752,1428.832,1144.752C1471.974,1144.752,1519.26,1144.752,1566.547,1144.752C1613.833,1144.752,1661.12,1144.752,1704.71,1144.752C1748.299,1144.752,1788.193,1144.752,1828.086,1144.752C1867.979,1144.752,1907.872,1144.752,1950.251,1144.752C1992.629,1144.752,2037.492,1144.752,2096.855,1144.752C2156.219,1144.752,2230.082,1144.752,2303.042,1144.752C2376.001,1144.752,2448.057,1144.752,2505.613,1144.752C2563.169,1144.752,2606.225,1144.752,2646.852,1130.844C2687.478,1116.935,2725.674,1089.119,2777.257,1075.21C2828.839,1061.302,2893.806,1061.302,2943.425,1061.302C2993.044,1061.302,3027.315,1061.302,3060.172,1061.302C3093.029,1061.302,3124.471,1061.302,3155.914,1061.302C3187.357,1061.302,3218.799,1061.302,3254.293,1027.079C3289.787,992.857,3329.331,924.411,3349.103,890.188L3368.876,855.966" id="repo-jarvis-L_node_fastapi_app_node_config_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M677.092,803.902L695.03,867.26C712.968,930.619,748.843,1057.335,785.809,1120.694C822.775,1184.052,860.831,1184.052,905.57,1195.743C950.309,1207.434,1001.731,1230.815,1027.442,1242.506L1053.153,1254.196" id="repo-jarvis-L_node_fastapi_app_node_edge_tts_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M1189.793,719.27L1209.443,725.275C1229.094,731.281,1268.395,743.291,1307.544,749.297C1346.693,755.302,1385.69,755.302,1428.832,755.302C1471.974,755.302,1519.26,755.302,1566.547,755.302C1613.833,755.302,1661.12,755.302,1704.71,755.302C1748.299,755.302,1788.193,755.302,1828.086,755.302C1867.979,755.302,1907.872,755.302,1934.335,755.302C1960.798,755.302,1973.831,755.302,1980.347,755.302L1986.863,755.302" id="repo-jarvis-L_node_chat_service_node_brain_service_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M1166.444,663.102L1189.986,652.419C1213.528,641.735,1260.612,620.369,1303.652,609.685C1346.693,599.002,1385.69,599.002,1428.832,599.002C1471.974,599.002,1519.26,599.002,1566.547,599.002C1613.833,599.002,1661.12,599.002,1704.71,599.002C1748.299,599.002,1788.193,599.002,1828.086,599.002C1867.979,599.002,1907.872,599.002,1950.251,599.002C1992.629,599.002,2037.492,599.002,2096.855,599.002C2156.219,599.002,2230.082,599.002,2287.049,594.85C2344.016,590.698,2384.087,582.393,2404.122,578.241L2424.157,574.089" id="repo-jarvis-L_node_chat_service_node_decision_types_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M1131.483,721.702L1160.852,750.769C1190.221,779.835,1248.958,837.969,1297.825,867.035C1346.693,896.102,1385.69,896.102,1428.832,896.102C1471.974,896.102,1519.26,896.102,1566.547,896.102C1613.833,896.102,1661.12,896.102,1704.71,896.102C1748.299,896.102,1788.193,896.102,1828.086,896.102C1867.979,896.102,1907.872,896.102,1950.251,896.102C1992.629,896.102,2037.492,896.102,2096.855,896.102C2156.219,896.102,2230.082,896.102,2287.398,896.857C2344.714,897.611,2385.484,899.12,2405.868,899.874L2426.253,900.629" id="repo-jarvis-L_node_chat_service_node_groq_service_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M1150.787,721.702L1176.939,737.369C1203.09,753.035,1255.393,784.369,1301.043,800.035C1346.693,815.702,1385.69,815.702,1428.832,815.702C1471.974,815.702,1519.26,815.702,1566.547,815.702C1613.833,815.702,1661.12,815.702,1704.71,815.702C1748.299,815.702,1788.193,815.702,1828.086,815.702C1867.979,815.702,1907.872,815.702,1932.66,816.679C1957.447,817.655,1967.129,819.608,1971.97,820.585L1976.81,821.561" id="repo-jarvis-L_node_chat_service_node_realtime_service_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M1189.793,688.729L1209.443,687.908C1229.094,687.086,1268.395,685.444,1307.544,684.623C1346.693,683.802,1385.69,683.802,1428.832,683.802C1471.974,683.802,1519.26,683.802,1566.547,683.802C1613.833,683.802,1661.12,683.802,1704.71,683.802C1748.299,683.802,1788.193,683.802,1828.086,683.802C1867.979,683.802,1907.872,683.802,1950.251,683.802C1992.629,683.802,2037.492,683.802,2096.855,683.802C2156.219,683.802,2230.082,683.802,2284.597,683.802C2339.112,683.802,2374.279,683.802,2391.862,683.802L2409.445,683.802" id="repo-jarvis-L_node_chat_service_node_vision_service_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M1121.121,663.102L1152.217,615.752C1183.312,568.402,1245.504,473.702,1296.098,426.352C1346.693,379.002,1385.69,379.002,1423.275,361.606C1460.859,344.21,1497.031,309.417,1515.117,292.021L1533.202,274.625" id="repo-jarvis-L_node_chat_service_node_task_manager_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M1147.323,663.102L1174.052,645.869C1200.78,628.635,1254.238,594.169,1300.465,576.935C1346.693,559.702,1385.69,559.702,1428.832,559.702C1471.974,559.702,1519.26,559.702,1566.547,559.702C1613.833,559.702,1661.12,559.702,1704.71,505.735C1748.299,451.769,1788.193,343.835,1828.086,289.869C1867.979,235.902,1907.872,235.902,1934.848,234.557C1961.825,233.212,1975.883,230.523,1982.913,229.178L1989.942,227.833" id="repo-jarvis-L_node_chat_service_node_task_executor_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M1125.771,663.102L1156.092,625.919C1186.413,588.735,1247.054,514.369,1296.873,477.185C1346.693,440.002,1385.69,440.002,1414.237,440.975C1442.784,441.947,1460.88,443.893,1469.928,444.866L1478.976,445.838" id="repo-jarvis-L_node_chat_service_node_chat_models_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M1114.368,721.702L1146.589,797.294C1178.811,872.885,1243.253,1024.069,1294.973,1099.66C1346.693,1175.252,1385.69,1175.252,1428.832,1175.252C1471.974,1175.252,1519.26,1175.252,1566.547,1175.252C1613.833,1175.252,1661.12,1175.252,1704.71,1175.252C1748.299,1175.252,1788.193,1175.252,1828.086,1175.252C1867.979,1175.252,1907.872,1175.252,1950.251,1175.252C1992.629,1175.252,2037.492,1175.252,2096.855,1175.252C2156.219,1175.252,2230.082,1175.252,2303.042,1175.252C2376.001,1175.252,2448.057,1175.252,2505.613,1175.252C2563.169,1175.252,2606.225,1175.252,2646.852,1165.31C2687.478,1155.369,2725.674,1135.485,2777.257,1125.544C2828.839,1115.602,2893.806,1115.602,2943.425,1115.602C2993.044,1115.602,3027.315,1115.602,3060.172,1115.602C3093.029,1115.602,3124.471,1115.602,3155.914,1115.602C3187.357,1115.602,3218.799,1115.602,3240.792,1115.602C3262.784,1115.602,3275.326,1115.602,3281.596,1115.602L3287.867,1115.602" id="repo-jarvis-L_node_chat_service_node_key_rotation_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M2114.641,726.002L2146.192,697.369C2177.742,668.735,2240.844,611.469,2292.416,582.835C2343.988,554.202,2384.031,554.202,2404.053,554.202L2424.074,554.202" id="repo-jarvis-L_node_brain_service_node_decision_types_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M2114.323,784.602L2145.927,813.569C2177.53,842.535,2240.738,900.469,2308.37,929.435C2376.001,958.402,2448.057,958.402,2505.613,958.402C2563.169,958.402,2606.225,958.402,2646.852,958.402C2687.478,958.402,2725.674,958.402,2777.257,958.402C2828.839,958.402,2893.806,958.402,2943.425,958.402C2993.044,958.402,3027.315,958.402,3060.172,958.402C3093.029,958.402,3124.471,958.402,3155.914,958.402C3187.357,958.402,3218.799,958.402,3252.004,941.219C3285.208,924.037,3320.174,889.671,3337.657,872.489L3355.14,855.306" id="repo-jarvis-L_node_brain_service_node_config_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M2173.848,755.302L2195.531,755.302C2217.214,755.302,2260.579,755.302,2318.29,755.302C2376.001,755.302,2448.057,755.302,2505.613,755.302C2563.169,755.302,2606.225,755.302,2646.852,755.302C2687.478,755.302,2725.674,755.302,2767.184,752.33C2808.694,749.357,2853.517,743.412,2875.928,740.44L2898.339,737.468" id="repo-jarvis-L_node_brain_service_node_groq_api_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M2535.09,874.802L2554.122,837.569C2573.154,800.335,2611.218,725.869,2649.348,599.527C2687.478,473.185,2725.674,294.969,2764.093,205.86C2802.512,116.752,2841.152,116.752,2860.473,116.752L2879.793,116.752" id="repo-jarvis-L_node_groq_service_node_vector_store_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M2540.017,933.402L2558.227,960.21C2576.438,987.019,2612.86,1040.635,2650.169,1100.535C2687.478,1160.435,2725.674,1226.619,2777.257,1259.71C2828.839,1292.802,2893.806,1292.802,2943.425,1292.802C2993.044,1292.802,3027.315,1292.802,3060.172,1292.802C3093.029,1292.802,3124.471,1292.802,3155.914,1292.802C3187.357,1292.802,3218.799,1292.802,3242.818,1292.802C3266.837,1292.802,3283.432,1292.802,3291.73,1292.802L3300.027,1292.802" id="repo-jarvis-L_node_groq_service_node_time_info_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M2547.972,933.402L2564.857,951.16C2581.742,968.919,2615.512,1004.435,2651.495,1053.535C2687.478,1102.635,2725.674,1165.319,2777.257,1196.66C2828.839,1228.002,2893.806,1228.002,2943.425,1228.002C2993.044,1228.002,3027.315,1228.002,3060.172,1228.002C3093.029,1228.002,3124.471,1228.002,3155.914,1228.002C3187.357,1228.002,3218.799,1228.002,3245.251,1226.146C3271.702,1224.289,3293.161,1220.577,3303.891,1218.72L3314.621,1216.864" id="repo-jarvis-L_node_groq_service_node_retry_util_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M2609.977,904.102L2616.527,904.102C2623.078,904.102,2636.18,904.102,2661.829,904.102C2687.478,904.102,2725.674,904.102,2777.257,904.102C2828.839,904.102,2893.806,904.102,2943.425,904.102C2993.044,904.102,3027.315,904.102,3060.172,904.102C3093.029,904.102,3124.471,904.102,3155.914,904.102C3187.357,904.102,3218.799,904.102,3248.57,895.84C3278.34,887.578,3306.437,871.054,3320.486,862.792L3334.535,854.53" id="repo-jarvis-L_node_groq_service_node_config_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M2541.221,874.802L2559.231,849.802C2577.241,824.802,2613.261,774.802,2650.37,749.802C2687.478,724.802,2725.674,724.802,2767.179,725.337C2808.683,725.871,2853.494,726.94,2875.9,727.475L2898.306,728.009" id="repo-jarvis-L_node_groq_service_node_groq_api_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M2194.445,850.693L2212.695,851.969C2230.945,853.246,2267.445,855.799,2306.094,861.393C2344.742,866.986,2385.54,875.621,2405.938,879.938L2426.337,884.255" id="repo-jarvis-L_node_realtime_service_node_groq_service_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M2096.136,822.352L2130.77,770.827C2165.405,719.302,2234.675,616.252,2299.763,544.019C2364.85,471.785,2425.755,430.368,2456.207,409.66L2486.66,388.951" id="repo-jarvis-L_node_realtime_service_node_tavily_api_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M2102.648,822.352L2136.198,788.46C2169.747,754.569,2236.846,686.785,2306.424,652.894C2376.001,619.002,2448.057,619.002,2505.613,619.002C2563.169,619.002,2606.225,619.002,2646.852,529.564C2687.478,440.127,2725.674,261.251,2764.103,175.223C2802.532,89.195,2841.193,96.014,2860.523,99.423L2879.854,102.833" id="repo-jarvis-L_node_realtime_service_node_vector_store_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M2111.097,863.352L2143.238,886.277C2175.38,909.202,2239.663,955.052,2307.832,977.977C2376.001,1000.902,2448.057,1000.902,2505.613,1000.902C2563.169,1000.902,2606.225,1000.902,2646.852,1029.944C2687.478,1058.985,2725.674,1117.069,2777.257,1146.11C2828.839,1175.152,2893.806,1175.152,2943.425,1175.152C2993.044,1175.152,3027.315,1175.152,3060.172,1175.152C3093.029,1175.152,3124.471,1175.152,3155.914,1175.152C3187.357,1175.152,3218.799,1175.152,3245.255,1177.419C3271.711,1179.686,3293.18,1184.22,3303.914,1186.486L3314.649,1188.753" id="repo-jarvis-L_node_realtime_service_node_retry_util_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M2194.445,835.264L2212.695,834.029C2230.945,832.794,2267.445,830.323,2321.723,829.088C2376.001,827.852,2448.057,827.852,2505.613,827.852C2563.169,827.852,2606.225,827.852,2646.852,827.852C2687.478,827.852,2725.674,827.852,2777.257,827.852C2828.839,827.852,2893.806,827.852,2943.425,827.852C2993.044,827.852,3027.315,827.852,3060.172,827.852C3093.029,827.852,3124.471,827.852,3155.914,827.852C3187.357,827.852,3218.799,827.852,3242.016,827.599C3265.233,827.345,3280.223,826.839,3287.718,826.585L3295.213,826.332" id="repo-jarvis-L_node_realtime_service_node_config_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M2626.781,683.802L2630.531,683.802C2634.281,683.802,2641.781,683.802,2664.63,683.802C2687.478,683.802,2725.674,683.802,2767.196,689.054C2808.717,694.306,2853.564,704.81,2875.987,710.062L2898.41,715.314" id="repo-jarvis-L_node_vision_service_node_groq_api_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M2553.443,713.102L2569.416,727.144C2585.389,741.185,2617.335,769.269,2652.407,783.31C2687.478,797.352,2725.674,797.352,2777.257,797.352C2828.839,797.352,2893.806,797.352,2943.425,797.352C2993.044,797.352,3027.315,797.352,3060.172,797.352C3093.029,797.352,3124.471,797.352,3155.914,797.352C3187.357,797.352,3218.799,797.352,3242.027,798.763C3265.255,800.173,3280.267,802.994,3287.773,804.405L3295.28,805.815" id="repo-jarvis-L_node_vision_service_node_config_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M3033.754,116.752L3038.393,116.752C3043.031,116.752,3052.309,116.752,3072.669,116.752C3093.029,116.752,3124.471,116.752,3155.914,116.752C3187.357,116.752,3218.799,116.752,3256.37,228.956C3293.94,341.16,3337.637,565.568,3359.486,677.772L3381.335,789.976" id="repo-jarvis-L_node_vector_store_node_config_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M1653.776,213.252L1662.881,210.194C1671.986,207.135,1690.196,201.019,1719.248,197.96C1748.299,194.902,1788.193,194.902,1828.086,194.902C1867.979,194.902,1907.872,194.902,1934.841,195.698C1961.809,196.493,1975.853,198.085,1982.875,198.88L1989.897,199.676" id="repo-jarvis-L_node_task_manager_node_task_executor_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M1682.812,271.852L1687.078,272.927C1691.343,274.002,1699.875,276.152,1724.087,277.227C1748.299,278.302,1788.193,278.302,1828.086,278.302C1867.979,278.302,1907.872,278.302,1950.251,278.302C1992.629,278.302,2037.492,278.302,2096.855,278.302C2156.219,278.302,2230.082,278.302,2298.804,318.877C2367.527,359.453,2431.108,440.603,2462.899,481.178L2494.69,521.753" id="repo-jarvis-L_node_task_manager_node_decision_types_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M2170.84,218.338L2193.024,220.39C2215.208,222.443,2259.577,226.547,2314.156,277.087C2368.735,327.627,2433.525,424.601,2465.92,473.089L2498.315,521.576" id="repo-jarvis-L_node_task_executor_node_decision_types_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M2122.396,180.852L2152.654,158.71C2182.912,136.568,2243.429,92.284,2309.715,70.142C2376.001,48,2448.057,48,2505.613,48C2563.169,48,2606.225,48,2646.852,48C2687.478,48,2725.674,48,2777.257,48C2828.839,48,2893.806,48,2943.425,48C2993.044,48,3027.315,48,3060.172,48C3093.029,48,3124.471,48,3155.914,48C3187.357,48,3218.799,48,3256.465,171.661C3294.13,295.321,3338.018,542.642,3359.962,666.303L3381.906,789.964" id="repo-jarvis-L_node_task_executor_node_config_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+<path d="M2170.84,201.966L2193.024,199.914C2215.208,197.861,2259.577,193.757,2314.367,229.044C2369.157,264.331,2434.369,339.01,2466.975,376.35L2499.581,413.689" id="repo-jarvis-L_node_task_executor_node_pollinations_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-jarvis_flowchart-v2-pointEnd)"/>
+</g>
+<g class="edgeLabels">
+<g class="edgeLabel" transform="translate(127.484375, 1376.6521167755127)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-50.484375" y="0" width="101.0625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">chats</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> through</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(458.1015625, 1335.6521167755127)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-72.2734375" y="0" width="144.546875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">calls</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> chat</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> endpoints</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(458.1015625, 1376.6521167755127)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-42.9140625" y="0" width="85.921875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">renders</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> orb</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(898.88671875, 692.4021224975586)">
+<g class="label" transform="translate(-0.27734375, -10.5)">
+<g>
+<rect class="background" x="-91.390625" y="0" width="183.3359375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">delegates</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> streaming</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> chat</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1828.0859375, 147.25212478637695)">
+<g class="label" transform="translate(-0.05078125, -10.5)">
+<g>
+<rect class="background" x="-70.0390625" y="0" width="140.1796875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">initializes</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> at</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> startup</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1566.546875, 928.5021209716797)">
+<g class="label" transform="translate(-0.05078125, -10.5)">
+<g>
+<rect class="background" x="-90.9375" y="0" width="181.9765625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">initializes</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> general</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> service</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1307.6953125, 858.1021213531494)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-87.8203125" y="0" width="175.640625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">routes</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> realtime</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> requests</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1101.87890625, 409.50212478637695)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-70.9296875" y="0" width="141.859375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">queries</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> task</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> results</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1101.87890625, 470.50212478637695)">
+<g class="label" transform="translate(0.453125, -10.5)">
+<g>
+<rect class="background" x="-83.9375" y="0" width="166.96875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">validates</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> requests</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> with</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2082.35546875, 1144.752119064331)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-69.1484375" y="0" width="138.296875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">loads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> settings</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> from</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(898.88671875, 1184.0521183013916)">
+<g class="label" transform="translate(-0.046875, -19.299999237060547)">
+<g>
+<rect class="background" x="-65.609375" y="0" width="131.3125" height="38.599998474121094"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">generates</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> spoken</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">responses</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1566.546875, 755.3021221160889)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-90.4765625" y="0" width="180.953125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">classifies</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Jarvis</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> requests</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1828.0859375, 599.0021228790283)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-77.1640625" y="0" width="154.328125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">uses</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> intent</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> constants</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1828.0859375, 896.1021213531494)">
+<g class="label" transform="translate(-0.27734375, -10.5)">
+<g>
+<rect class="background" x="-82.953125" y="0" width="166.4609375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">delegates</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> general</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> chat</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1566.546875, 815.7021217346191)">
+<g class="label" transform="translate(-0.27734375, -10.5)">
+<g>
+<rect class="background" x="-84.71875" y="0" width="169.9921875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">delegates</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> realtime</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> chat</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1828.0859375, 683.8021221160889)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-97.1796875" y="0" width="194.359375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">delegates</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> image</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> questions</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1307.6953125, 379.00212478637695)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-94.4921875" y="0" width="188.984375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">submits</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> background</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> tasks</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1566.546875, 559.7021236419678)">
+<g class="label" transform="translate(0, -19.299999237060547)">
+<g>
+<rect class="background" x="-81.609375" y="0" width="163.21875" height="38.599998474121094"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">executes</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> synchronous</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">tasks</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1307.6953125, 440.00212478637695)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-79.8203125" y="0" width="159.640625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">stores</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> chat</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> messages</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2303.9453125, 1175.252119064331)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-59.8125" y="0" width="119.625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">rotates</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> API</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> keys</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2303.9453125, 554.2021236419678)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-54.921875" y="0" width="109.9375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">maps</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> routes</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> to</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2763.87109375, 958.40212059021)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-74.9375" y="0" width="149.875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">loads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> model</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> settings</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2520.11328125, 755.3021221160889)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-80.2578125" y="0" width="160.515625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">invokes</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> classifier</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> LLM</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2763.87109375, 116.75212478637695)">
+<g class="label" transform="translate(-0.27734375, -10.5)">
+<g>
+<rect class="background" x="-91.8125" y="0" width="184.1796875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">retrieves</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> memory</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> context</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2958.7734375, 1292.802116394043)">
+<g class="label" transform="translate(-0.05078125, -10.5)">
+<g>
+<rect class="background" x="-63.8125" y="0" width="127.7265625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">adds</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> current</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> time</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2958.7734375, 1228.0021171569824)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-80.265625" y="0" width="160.625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">retries</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> LLM</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> invocation</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2958.7734375, 904.1021213531494)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-70.9296875" y="0" width="141.859375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">loads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Groq</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> settings</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2763.87109375, 724.8021221160889)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-70.484375" y="0" width="140.96875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">invokes</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> chat</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> model</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2313.40324, 860.35381)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-86.953125" y="0" width="174" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">extends</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> prompt</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> building</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2262.78974, 574.42756)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-63.8125" y="0" width="127.71875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">searches</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> web</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> via</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2520.11328125, 619.0021228790283)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-80.6953125" y="0" width="161.390625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">uses</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> memory</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> retrieval</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2763.87109375, 1175.1521186828613)">
+<g class="label" transform="translate(-0.3359375, -10.5)">
+<g>
+<rect class="background" x="-61.5859375" y="0" width="123.84375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">uses</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> retry</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> helper</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2763.87109375, 827.8521213531494)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-65.6015625" y="0" width="131.203125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">loads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> API</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> settings</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2763.87109375, 683.8021221160889)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-64.703125" y="0" width="129.40625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">calls</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> vision</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> model</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2958.7734375, 797.3521213531494)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-73.6015625" y="0" width="147.203125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">loads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> vision</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> settings</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(3155.9140625, 116.75212478637695)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-71.828125" y="0" width="143.65625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">loads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> storage</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> paths</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1828.0859375, 194.90212440490723)">
+<g class="label" transform="translate(-0.05078125, -10.5)">
+<g>
+<rect class="background" x="-90.0625" y="0" width="180.2265625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">delegates</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> task</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> execution</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2082.35546875, 278.3021240234375)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-70.0390625" y="0" width="140.078125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">checks</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> intent</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> types</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2303.9453125, 230.65212440490723)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-77.1640625" y="0" width="154.328125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">uses</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> intent</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> constants</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2763.87109375, 48)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-87.390625" y="0" width="174.78125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">loads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> execution</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> settings</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2359.11677, 252.83306)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-78.0546875" y="0" width="156.203125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">generates</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> images</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> via</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+<g class="nodes">
+<a href="https://github.com/gyana07-prog/jarvis-intelligent-ai-assistant/blob/main/frontend/script.js" target="_blank" rel="noopener noreferrer" aria-label="View frontend/script.js on GitHub">
+<title>View frontend/script.js on GitHub</title>
+<g class="node default toneBlue" id="repo-jarvis-flowchart-node_web_ui-0" transform="translate(293.171875, 1376.6521167755127)">
+<rect class="basic label-container" x="-70.15625" y="-29.299999237060547" width="140.3125" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Web</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Chat</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> UI</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[script.js]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/jarvis-intelligent-ai-assistant/blob/main/frontend/orb.js" target="_blank" rel="noopener noreferrer" aria-label="View frontend/orb.js on GitHub">
+<title>View frontend/orb.js on GitHub</title>
+<g class="node default toneBlue" id="repo-jarvis-flowchart-node_orb_animation-1" transform="translate(668.796875, 1376.6521167755127)">
+<rect class="basic label-container" x="-74.7421875" y="-29.299999237060547" width="149.484375" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Orb</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Animation</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[orb.js]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/jarvis-intelligent-ai-assistant/blob/main/app/main.py" target="_blank" rel="noopener noreferrer" aria-label="View app/main.py on GitHub">
+<title>View app/main.py on GitHub</title>
+<g class="node default toneAmber" id="repo-jarvis-flowchart-node_fastapi_app-2" transform="translate(668.796875, 774.6021213531494)">
+<rect class="basic label-container" x="-93.421875" y="-29.299999237060547" width="186.84375" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">FastAPI</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Application</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[main.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/jarvis-intelligent-ai-assistant/blob/main/app/models.py" target="_blank" rel="noopener noreferrer" aria-label="View app/models.py on GitHub">
+<title>View app/models.py on GitHub</title>
+<g class="node default toneAmber" id="repo-jarvis-flowchart-node_chat_models-3" transform="translate(1566.546875, 455.25212478637695)">
+<rect class="basic label-container" x="-83.59375" y="-29.299999237060547" width="167.1875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Chat</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> API</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Models</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[models.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/jarvis-intelligent-ai-assistant/blob/main/app/services/chat_service.py" target="_blank" rel="noopener noreferrer" aria-label="View app/services/chat_service.py on GitHub">
+<title>View app/services/chat_service.py on GitHub</title>
+<g class="node default toneAmber" id="repo-jarvis-flowchart-node_chat_service-4" transform="translate(1101.87890625, 692.4021224975586)">
+<rect class="basic label-container" x="-87.9140625" y="-29.299999237060547" width="175.828125" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Chat</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Orchestrator</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[chat_service.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/jarvis-intelligent-ai-assistant/blob/main/app/services/brain_service.py" target="_blank" rel="noopener noreferrer" aria-label="View app/services/brain_service.py on GitHub">
+<title>View app/services/brain_service.py on GitHub</title>
+<g class="node default toneMint" id="repo-jarvis-flowchart-node_brain_service-5" transform="translate(2082.35546875, 755.3021221160889)">
+<rect class="basic label-container" x="-91.4921875" y="-29.299999237060547" width="182.984375" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Brain</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Intent</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Router</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[brain_service.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/jarvis-intelligent-ai-assistant/blob/main/app/services/decision_types.py" target="_blank" rel="noopener noreferrer" aria-label="View app/services/decision_types.py on GitHub">
+<title>View app/services/decision_types.py on GitHub</title>
+<g class="node default toneMint" id="repo-jarvis-flowchart-node_decision_types-6" transform="translate(2520.11328125, 554.2021236419678)">
+<rect class="basic label-container" x="-92.0390625" y="-29.299999237060547" width="184.078125" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Decision</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Types</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[decision_types.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/jarvis-intelligent-ai-assistant/blob/main/app/services/groq_service.py" target="_blank" rel="noopener noreferrer" aria-label="View app/services/groq_service.py on GitHub">
+<title>View app/services/groq_service.py on GitHub</title>
+<g class="node default toneMint" id="repo-jarvis-flowchart-node_groq_service-7" transform="translate(2520.11328125, 904.1021213531494)">
+<rect class="basic label-container" x="-89.86328125" y="-29.299999237060547" width="179.7265625" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Groq</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Chat</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Service</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[groq_service.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/jarvis-intelligent-ai-assistant/blob/main/app/services/realtime_service.py" target="_blank" rel="noopener noreferrer" aria-label="View app/services/realtime_service.py on GitHub">
+<title>View app/services/realtime_service.py on GitHub</title>
+<g class="node default toneMint" id="repo-jarvis-flowchart-node_realtime_service-8" transform="translate(2082.35546875, 842.8521213531494)">
+<rect class="basic label-container" x="-112.08984375" y="-20.5" width="224.1796875" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Realtime</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Search</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Service</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/jarvis-intelligent-ai-assistant/blob/main/app/services/vision_service.py" target="_blank" rel="noopener noreferrer" aria-label="View app/services/vision_service.py on GitHub">
+<title>View app/services/vision_service.py on GitHub</title>
+<g class="node default toneMint" id="repo-jarvis-flowchart-node_vision_service-9" transform="translate(2520.11328125, 683.8021221160889)">
+<rect class="basic label-container" x="-106.66796875" y="-29.299999237060547" width="213.3359375" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Vision</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Analysis</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Service</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[vision_service.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/jarvis-intelligent-ai-assistant/blob/main/app/services/vector_store.py" target="_blank" rel="noopener noreferrer" aria-label="View app/services/vector_store.py on GitHub">
+<title>View app/services/vector_store.py on GitHub</title>
+<g class="node default toneRose" id="repo-jarvis-flowchart-node_vector_store-10" transform="translate(2958.7734375, 116.75212478637695)">
+<path d="M0,13.63474925415542 a74.98046875,13.63474925415542 0,0,0 149.9609375,0 a74.98046875,13.63474925415542 0,0,0 -149.9609375,0 l0,60.23474772827652 a74.98046875,13.63474925415542 0,0,0 149.9609375,0 l0,-60.23474772827652" class="basic label-container outer-path" transform="translate(-74.98046875, -43.75212311829368)"/>
+<g class="label" transform="translate(-0.05078125, -11.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">FAISS</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Vector</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Store</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[vector_store.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/jarvis-intelligent-ai-assistant/blob/main/app/services/task_manager.py" target="_blank" rel="noopener noreferrer" aria-label="View app/services/task_manager.py on GitHub">
+<title>View app/services/task_manager.py on GitHub</title>
+<g class="node default toneRose" id="repo-jarvis-flowchart-node_task_manager-11" transform="translate(1566.546875, 242.5521240234375)">
+<rect class="basic label-container" x="-119.359375" y="-29.299999237060547" width="238.71875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Background</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Task</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Manager</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[task_manager.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/jarvis-intelligent-ai-assistant/blob/main/app/services/task_executor.py" target="_blank" rel="noopener noreferrer" aria-label="View app/services/task_executor.py on GitHub">
+<title>View app/services/task_executor.py on GitHub</title>
+<g class="node default toneRose" id="repo-jarvis-flowchart-node_task_executor-12" transform="translate(2082.35546875, 210.15212440490723)">
+<rect class="basic label-container" x="-88.484375" y="-29.299999237060547" width="176.96875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Task</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Executor</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[task_executor.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/jarvis-intelligent-ai-assistant/blob/main/config.py" target="_blank" rel="noopener noreferrer" aria-label="View config.py on GitHub">
+<title>View config.py on GitHub</title>
+<g class="node default toneIndigo" id="repo-jarvis-flowchart-node_config-13" transform="translate(3387.8046875, 823.2021217346191)">
+<rect class="basic label-container" x="-88.59375" y="-29.299999237060547" width="177.1875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">App</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Configuration</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[config.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/jarvis-intelligent-ai-assistant/blob/main/app/utils/key_rotation.py" target="_blank" rel="noopener noreferrer" aria-label="View app/utils/key_rotation.py on GitHub">
+<title>View app/utils/key_rotation.py on GitHub</title>
+<g class="node default toneIndigo" id="repo-jarvis-flowchart-node_key_rotation-14" transform="translate(3387.8046875, 1115.6021194458008)">
+<rect class="basic label-container" x="-95.9375" y="-29.299999237060547" width="191.875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Key</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Rotation</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Helper</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[key_rotation.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/jarvis-intelligent-ai-assistant/blob/main/app/utils/retry.py" target="_blank" rel="noopener noreferrer" aria-label="View app/utils/retry.py on GitHub">
+<title>View app/utils/retry.py on GitHub</title>
+<g class="node default toneIndigo" id="repo-jarvis-flowchart-node_retry_util-15" transform="translate(3387.8046875, 1204.2021179199219)">
+<rect class="basic label-container" x="-69.2421875" y="-29.299999237060547" width="138.484375" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Retry</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Helper</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[retry.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/jarvis-intelligent-ai-assistant/blob/main/app/utils/time_info.py" target="_blank" rel="noopener noreferrer" aria-label="View app/utils/time_info.py on GitHub">
+<title>View app/utils/time_info.py on GitHub</title>
+<g class="node default toneIndigo" id="repo-jarvis-flowchart-node_time_info-16" transform="translate(3387.8046875, 1292.802116394043)">
+<rect class="basic label-container" x="-83.77734375" y="-29.299999237060547" width="167.5546875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Time</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Information</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[time_info.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/jarvis-intelligent-ai-assistant/blob/main/app/generate_thinking_audio.py" target="_blank" rel="noopener noreferrer" aria-label="View app/generate_thinking_audio.py on GitHub">
+<title>View app/generate_thinking_audio.py on GitHub</title>
+<g class="node default toneIndigo" id="repo-jarvis-flowchart-node_thinking_audio-17" transform="translate(3387.8046875, 1372.6021156311035)">
+<rect class="basic label-container" x="-115.0625" y="-20.5" width="230.125" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Thinking</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Audio</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Generator</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<g class="node default toneBlue" id="repo-jarvis-flowchart-node_user-18" transform="translate(31.2265625, 1376.6521167755127)">
+<circle class="basic label-container" r="23.2265625" cx="0" cy="0"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">User</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="node default toneMint" id="repo-jarvis-flowchart-node_groq_api-19" transform="translate(2958.7734375, 729.4521217346191)">
+<rect class="basic label-container" x="-56.46875" y="-20.5" width="112.9375" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Groq</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> API</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="node default toneMint" id="repo-jarvis-flowchart-node_tavily_api-20" transform="translate(2520.11328125, 366.2021236419678)">
+<rect class="basic label-container" x="-86.2578125" y="-20.5" width="172.515625" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Tavily</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Search</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> API</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="node default toneIndigo" id="repo-jarvis-flowchart-node_edge_tts-21" transform="translate(1101.87890625, 1276.3521175384521)">
+<rect class="basic label-container" x="-88.82421875" y="-20.5" width="177.6484375" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Edge</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> TTS</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Service</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="node default toneMint" id="repo-jarvis-flowchart-node_pollinations-22" transform="translate(2520.11328125, 437.2021236419678)">
+<rect class="basic label-container" x="-104.0546875" y="-20.5" width="208.109375" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Pollinations</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Image</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> API</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs/>
+<defs/>
+</svg>

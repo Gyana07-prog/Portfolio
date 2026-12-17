@@ -1,0 +1,242 @@
+.portfolio-tool {
+  min-width: 0;
+  color: var(--fg);
+  text-align: left;
+}
+.portfolio-tool h3 {
+  margin: 0 0 0.6rem;
+  color: var(--fg);
+  font-size: 1.04rem;
+  letter-spacing: -0.02em;
+}
+.tool-intro,
+.tool-profile p,
+.tool-highlights ul {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.tool-console {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.tool-suggestions,
+.tool-links,
+.tool-resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+.tool-suggestions button,
+.tool-links a,
+.tool-resume-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.5rem;
+  max-width: 100%;
+  padding: 0.48rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.45rem;
+  background: var(--panel);
+  color: var(--fg);
+  font: inherit;
+  font-size: 0.875rem;
+  line-height: 1.3;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+.tool-links a,
+.tool-resume-actions a {
+  color: var(--accent);
+}
+.tool-suggestions button:hover,
+.tool-links a:hover,
+.tool-resume-actions a:hover {
+  border-color: var(--accent);
+}
+.tool-history {
+  min-height: 0;
+  max-height: min(47dvh, 27rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.tool-history:empty {
+  display: none;
+}
+.tool-exchange {
+  display: grid;
+  gap: 0.65rem;
+  padding: 0.95rem 0;
+  border-top: 1px solid var(--line);
+}
+.tool-question {
+  justify-self: end;
+  max-width: 94%;
+  border-radius: 0.6rem 0.6rem 0 0.6rem;
+  padding: 0.5rem 0.75rem;
+  background: color-mix(in srgb, var(--accent) 11%, var(--panel));
+  overflow-wrap: anywhere;
+}
+.tool-answer {
+  margin: 0;
+  color: var(--fg);
+  font-size: 0.96rem;
+  line-height: 1.6;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.tool-input {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.4rem 0.45rem 0.4rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 0.55rem;
+  background: var(--bg);
+  color: var(--accent);
+}
+.tool-input:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.tool-input input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--fg);
+  font: inherit;
+  font-size: 1rem;
+}
+.tool-input input::placeholder {
+  color: var(--muted);
+}
+.tool-input button {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 0.35rem;
+  background: var(--accent);
+  color: var(--bg);
+  cursor: pointer;
+}
+.tool-input button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.voice-tools,
+.voice-tools button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.voice-tools {
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.voice-tools button {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 8px 10px;
+}
+.voice-tools button:hover,
+.voice-tools button[aria-pressed='true'] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.voice-tools span:not(:empty) {
+  width: 100%;
+}
+.is-terminal .tool-input input,
+.is-terminal .tool-suggestions button,
+.is-terminal .tool-question,
+.is-terminal .tool-answer {
+  font-family: var(--mono);
+}
+.is-terminal .tool-question {
+  justify-self: start;
+  padding: 0;
+  background: none;
+  color: var(--accent);
+}
+.tool-recruiter {
+  display: grid;
+  gap: 1rem;
+}
+.tool-profile span {
+  font-size: 1.4rem;
+  font-weight: 650;
+  letter-spacing: -0.04em;
+}
+.tool-profile p {
+  font-family: var(--mono);
+  font-size: 0.875rem;
+}
+.tool-highlights {
+  display: grid;
+  gap: 1.15rem;
+  padding: 1rem 0;
+  border-block: 1px solid var(--line);
+}
+.tool-highlights ul {
+  padding-left: 1.15rem;
+  font-size: 0.92rem;
+}
+.tool-recruiter > h3 {
+  margin-bottom: -0.5rem;
+}
+.tool-interview > div {
+  border-top: 1px solid var(--line);
+}
+.tool-interview > div:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.tool-interview button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  padding: 0.75rem 0;
+  border: 0;
+  text-align: left;
+  font: inherit;
+  background: transparent;
+  color: var(--fg);
+  cursor: pointer;
+}
+.tool-interview button span {
+  font-size: 1.2rem;
+  color: var(--accent);
+}
+.tool-interview [id^='interview-'] {
+  padding-bottom: 0.8rem;
+}
+.tool-interview .tool-links {
+  margin-top: 0.6rem;
+}
+.tool-resume {
+  display: grid;
+  gap: 0.8rem;
+}
+.tool-resume object {
+  width: 100%;
+  height: min(56dvh, 42rem);
+  min-height: 14rem;
+  border: 1px solid var(--line);
+  border-radius: 0.45rem;
+  background: var(--panel);
+}
+.tool-resume object p {
+  margin: 1rem;
+}

@@ -1,0 +1,411 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="repo-covid-dashboard" class="flowchart" viewBox="-7 -7 932.0234375 1138.199951171875" role="graphics-document document" aria-roledescription="flowchart-v2">
+<g>
+<marker id="repo-covid-dashboard_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-covid-dashboard_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-covid-dashboard_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto">
+<path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-covid-dashboard_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto">
+<polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-covid-dashboard_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-covid-dashboard_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-covid-dashboard_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-covid-dashboard_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-covid-dashboard_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-covid-dashboard_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-covid-dashboard_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+<path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-covid-dashboard_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+<path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath"/>
+</marker>
+<g class="root">
+<g class="clusters">
+<g class="cluster" id="repo-covid-dashboard-group_datasets">
+<rect x="672.9296875" y="8" width="237.09375" height="339.1999969482422"/>
+<g class="cluster-label" transform="translate(755.8515625, 8)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">CSV</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Data</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="cluster" id="repo-covid-dashboard-group_gapminder">
+<rect x="307.28125" y="901.799991607666" width="602.7421875" height="214.39999771118164"/>
+<g class="cluster-label" transform="translate(536.7265625, 901.799991607666)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Gapminder</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Explorer</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="cluster" id="repo-covid-dashboard-group_covid">
+<rect x="307.28125" y="367.1999969482422" width="602.7421875" height="514.5999946594238"/>
+<g class="cluster-label" transform="translate(530.34375, 367.1999969482422)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">COVID-19</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Dashboard</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+<g class="edgePaths">
+<path d="M111.007,718.283L129.323,695.602C147.639,672.922,184.271,627.561,216.983,604.88C249.695,582.2,278.488,582.2,298.342,582.2C318.195,582.2,329.109,582.2,334.566,582.2L340.023,582.2" id="repo-covid-dashboard-L_node_visitor_node_covid_app_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-covid-dashboard_flowchart-v2-pointEnd)"/>
+<path d="M108.078,818.945L126.882,845.221C145.686,871.497,183.294,924.048,216.495,950.324C249.695,976.6,278.488,976.6,295.968,976.6C313.448,976.6,319.615,976.6,322.698,976.6L325.781,976.6" id="repo-covid-dashboard-L_node_visitor_node_gap_app_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-covid-dashboard_flowchart-v2-pointEnd)"/>
+<path d="M444.013,552.9L466.77,533.867C489.527,514.833,535.041,476.767,573.194,457.733C611.346,438.7,642.138,438.7,676.044,378.554C709.95,318.408,746.971,198.115,765.481,137.969L783.991,77.823" id="repo-covid-dashboard-L_node_covid_app_node_individual_data_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-covid-dashboard_flowchart-v2-pointEnd)"/>
+<path d="M473.938,574.439L491.707,572.316C509.477,570.193,545.016,565.946,578.181,563.823C611.346,561.7,642.138,561.7,662.621,561.7C683.104,561.7,693.279,561.7,698.366,561.7L703.453,561.7" id="repo-covid-dashboard-L_node_covid_app_node_covid_summary_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-covid-dashboard_flowchart-v2-pointEnd)"/>
+<path d="M463.683,611.5L483.161,621.933C502.64,632.367,541.597,653.233,576.472,663.667C611.346,674.1,642.138,674.1,665.913,672.418C689.688,670.736,706.445,667.371,714.824,665.689L723.203,664.007" id="repo-covid-dashboard-L_node_covid_app_node_covid_filter_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-covid-dashboard_flowchart-v2-pointEnd)"/>
+<path d="M436.044,611.5L460.129,637.575C484.214,663.65,532.385,715.8,571.865,741.875C611.346,767.95,642.138,767.95,666.15,765.839C690.162,763.727,707.394,759.504,716.011,757.393L724.627,755.282" id="repo-covid-dashboard-L_node_covid_app_node_covid_chart_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-covid-dashboard_flowchart-v2-pointEnd)"/>
+<path d="M458.026,552.9L478.447,540.7C498.869,528.5,539.712,504.1,575.529,491.9C611.346,479.7,642.138,479.7,675.405,427.481C708.671,375.262,744.413,270.823,762.283,218.604L780.154,166.385" id="repo-covid-dashboard-L_node_covid_app_node_state_data_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-covid-dashboard_flowchart-v2-pointEnd)"/>
+<path d="M473.938,558.916L491.707,552.547C509.477,546.178,545.016,533.439,578.181,527.069C611.346,520.7,642.138,520.7,675.735,473.472C709.332,426.244,745.735,331.788,763.936,284.56L782.138,237.332" id="repo-covid-dashboard-L_node_covid_app_node_age_data_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-covid-dashboard_flowchart-v2-pointEnd)"/>
+<path d="M727.125,637.38L718.092,635.567C709.06,633.754,690.995,630.127,666.566,628.313C642.138,626.5,611.346,626.5,578.826,622.079C546.307,617.657,512.059,608.814,494.935,604.393L477.81,599.972" id="repo-covid-dashboard-L_node_covid_filter_node_covid_app_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-covid-dashboard_flowchart-v2-pointEnd)"/>
+<path d="M436.228,552.9L460.282,527.033C484.337,501.167,532.446,449.433,571.896,423.567C611.346,397.7,642.138,397.7,675.898,344.38C709.658,291.061,746.386,184.421,764.75,131.102L783.114,77.782" id="repo-covid-dashboard-L_node_covid_app_node_individual_data_2" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-covid-dashboard_flowchart-v2-pointEnd)"/>
+<path d="M446.807,611.5L469.098,628.767C491.389,646.033,535.972,680.567,573.659,697.833C611.346,715.1,642.138,715.1,666.144,716.829C690.15,718.557,707.37,722.014,715.98,723.743L724.59,725.472" id="repo-covid-dashboard-L_node_covid_app_node_covid_chart_2" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-covid-dashboard_flowchart-v2-pointEnd)"/>
+<path d="M429.474,611.5L454.654,647.5C479.834,683.5,530.195,755.5,570.77,791.5C611.346,827.5,642.138,827.5,662.323,827.5C682.508,827.5,692.086,827.5,696.875,827.5L701.664,827.5" id="repo-covid-dashboard-L_node_covid_app_node_covid_styles_0" class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-covid-dashboard_flowchart-v2-pointEnd)"/>
+<path d="M488.18,956.151L503.576,952.176C518.971,948.201,549.763,940.25,580.555,936.275C611.346,932.3,642.138,932.3,676.265,831.272C710.391,730.244,747.853,528.189,766.584,427.161L785.315,326.133" id="repo-covid-dashboard-L_node_gap_app_node_gap_data_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-covid-dashboard_flowchart-v2-pointEnd)"/>
+<path d="M488.18,975.077L503.576,974.781C518.971,974.484,549.763,973.892,580.555,973.596C611.346,973.3,642.138,973.3,661.331,973.3C680.525,973.3,688.12,973.3,691.917,973.3L695.715,973.3" id="repo-covid-dashboard-L_node_gap_app_node_gap_scatter_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-covid-dashboard_flowchart-v2-pointEnd)"/>
+<path d="M467.915,1005.9L486.688,1015.233C505.462,1024.567,543.008,1043.233,577.177,1052.567C611.346,1061.9,642.138,1061.9,662.932,1061.9C683.727,1061.9,694.523,1061.9,699.922,1061.9L705.32,1061.9" id="repo-covid-dashboard-L_node_gap_app_node_gap_box_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-covid-dashboard_flowchart-v2-pointEnd)"/>
+</g>
+<g class="edgeLabels">
+<g class="edgeLabel" transform="translate(220.90234375, 582.1999969482422)">
+<g class="label" transform="translate(-0.05078125, -10.5)">
+<g>
+<rect class="background" x="-63.828125" y="0" width="127.7578125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">opens</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> dashboard</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(220.90234375, 976.5999908447266)">
+<g class="label" transform="translate(-0.05078125, -10.5)">
+<g>
+<rect class="background" x="-63.828125" y="0" width="127.7578125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">opens</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> dashboard</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(580.5546875, 438.6999969482422)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-50.0234375" y="0" width="100.046875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">loads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> records</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(580.5546875, 561.6999969482422)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-54.921875" y="0" width="109.84375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">renders</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> counts</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(580.5546875, 674.0999946594238)">
+<g class="label" transform="translate(-0.3359375, -10.5)">
+<g>
+<rect class="background" x="-46.4609375" y="0" width="93.59375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">renders</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> filter</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(580.5546875, 767.9499931335449)">
+<g class="label" transform="translate(-0.5, -10.5)">
+<g>
+<rect class="background" x="-63.8046875" y="0" width="128.609375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">registers</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> callback</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(580.5546875, 479.6999969482422)">
+<g class="label" transform="translate(-0.2734375, -10.5)">
+<g>
+<rect class="background" x="-69.6015625" y="0" width="139.75" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">documents</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> dataset</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(580.5546875, 520.6999969482422)">
+<g class="label" transform="translate(-0.2734375, -10.5)">
+<g>
+<rect class="background" x="-69.6015625" y="0" width="139.75" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">documents</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> dataset</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(599.3237, 626.5)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-54.921875" y="0" width="109.84375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">supplies</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> status</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(580.5546875, 397.6999969482422)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-50.015625" y="0" width="100.03125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">filters</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> records</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(580.5546875, 715.0999946594238)">
+<g class="label" transform="translate(-0.05078125, -10.5)">
+<g>
+<rect class="background" x="-52.703125" y="0" width="105.5078125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">updates</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> figure</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel">
+<g class="label" transform="translate(0, 0)">
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"/>
+</text>
+</g>
+</g>
+<g>
+<rect class="background"/>
+</g>
+<g class="edgeLabel" transform="translate(580.5546875, 932.299991607666)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-38.921875" y="0" width="77.9375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">loads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> data</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(580.5546875, 973.299991607666)">
+<g class="label" transform="translate(-0.2734375, -10.5)">
+<g>
+<rect class="background" x="-42.921875" y="0" width="86.390625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">defines</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> plot</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(580.5546875, 1061.899990081787)">
+<g class="label" transform="translate(-0.2734375, -10.5)">
+<g>
+<rect class="background" x="-42.921875" y="0" width="86.390625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">defines</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> plot</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+<g class="nodes">
+<a href="https://github.com/gyana07-prog/corona-virus-covid-19-dashboard-on-dash/blob/main/Covid_19/app.py" target="_blank" rel="noopener noreferrer" aria-label="View Covid_19/app.py on GitHub">
+<title>View Covid_19/app.py on GitHub</title>
+<g class="node default toneBlue" id="repo-covid-dashboard-flowchart-node_covid_app-0" transform="translate(408.98046875, 582.1999969482422)">
+<rect class="basic label-container" x="-64.95703125" y="-29.299999237060547" width="129.9140625" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">COVID</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> app</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[app.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/corona-virus-covid-19-dashboard-on-dash/blob/main/Covid_19/app.py" target="_blank" rel="noopener noreferrer" aria-label="View Covid_19/app.py on GitHub">
+<title>View Covid_19/app.py on GitHub</title>
+<g class="node default toneBlue" id="repo-covid-dashboard-flowchart-node_covid_summary-1" transform="translate(791.4765625, 561.6999969482422)">
+<rect class="basic label-container" x="-84.0234375" y="-29.299999237060547" width="168.046875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Case</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> summaries</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[app.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/corona-virus-covid-19-dashboard-on-dash/blob/main/Covid_19/app.py" target="_blank" rel="noopener noreferrer" aria-label="View Covid_19/app.py on GitHub">
+<title>View Covid_19/app.py on GitHub</title>
+<g class="node default toneBlue" id="repo-covid-dashboard-flowchart-node_covid_filter-2" transform="translate(791.4765625, 650.2999954223633)">
+<rect class="basic label-container" x="-64.3515625" y="-29.299999237060547" width="128.703125" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Status</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> filter</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[app.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/corona-virus-covid-19-dashboard-on-dash/blob/main/Covid_19/app.py" target="_blank" rel="noopener noreferrer" aria-label="View Covid_19/app.py on GitHub">
+<title>View Covid_19/app.py on GitHub</title>
+<g class="node default toneBlue" id="repo-covid-dashboard-flowchart-node_covid_chart-3" transform="translate(791.4765625, 738.8999938964844)">
+<rect class="basic label-container" x="-62.96484375" y="-29.299999237060547" width="125.9296875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">State</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> chart</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[app.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/corona-virus-covid-19-dashboard-on-dash/blob/main/Covid_19/assets/styles.css" target="_blank" rel="noopener noreferrer" aria-label="View Covid_19/assets/styles.css on GitHub">
+<title>View Covid_19/assets/styles.css on GitHub</title>
+<g class="node default toneBlue" id="repo-covid-dashboard-flowchart-node_covid_styles-4" transform="translate(791.4765625, 827.4999923706055)">
+<rect class="basic label-container" x="-85.8125" y="-29.299999237060547" width="171.625" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Dashboard</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> styles</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[styles.css]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/corona-virus-covid-19-dashboard-on-dash/blob/main/dashboard.py" target="_blank" rel="noopener noreferrer" aria-label="View dashboard.py on GitHub">
+<title>View dashboard.py on GitHub</title>
+<g class="node default toneAmber" id="repo-covid-dashboard-flowchart-node_gap_app-5" transform="translate(408.98046875, 976.5999908447266)">
+<rect class="basic label-container" x="-79.19921875" y="-29.299999237060547" width="158.3984375" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Gapminder</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> app</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[dashboard.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/corona-virus-covid-19-dashboard-on-dash/blob/main/dashboard.py" target="_blank" rel="noopener noreferrer" aria-label="View dashboard.py on GitHub">
+<title>View dashboard.py on GitHub</title>
+<g class="node default toneAmber" id="repo-covid-dashboard-flowchart-node_gap_scatter-6" transform="translate(791.4765625, 973.299991607666)">
+<rect class="basic label-container" x="-91.76171875" y="-29.299999237060547" width="183.5234375" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Population</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> vs</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> GDP</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[dashboard.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/corona-virus-covid-19-dashboard-on-dash/blob/main/dashboard.py" target="_blank" rel="noopener noreferrer" aria-label="View dashboard.py on GitHub">
+<title>View dashboard.py on GitHub</title>
+<g class="node default toneAmber" id="repo-covid-dashboard-flowchart-node_gap_box-7" transform="translate(791.4765625, 1061.899990081787)">
+<rect class="basic label-container" x="-82.15625" y="-29.299999237060547" width="164.3125" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">GDP</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> distribution</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[dashboard.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/corona-virus-covid-19-dashboard-on-dash/blob/main/Covid_19/IndividualDetails.csv" target="_blank" rel="noopener noreferrer" aria-label="View Covid_19/IndividualDetails.csv on GitHub">
+<title>View Covid_19/IndividualDetails.csv on GitHub</title>
+<g class="node default toneMint" id="repo-covid-dashboard-flowchart-node_individual_data-8" transform="translate(791.4765625, 53.5)">
+<rect class="basic label-container" x="-77.8046875" y="-20.5" width="155.609375" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Patient</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> records</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/corona-virus-covid-19-dashboard-on-dash/blob/main/Covid_19/covid_19_india.csv" target="_blank" rel="noopener noreferrer" aria-label="View Covid_19/covid_19_india.csv on GitHub">
+<title>View Covid_19/covid_19_india.csv on GitHub</title>
+<g class="node default toneMint" id="repo-covid-dashboard-flowchart-node_state_data-9" transform="translate(791.4765625, 133.29999923706055)">
+<rect class="basic label-container" x="-96.046875" y="-29.299999237060547" width="192.09375" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">State</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> statistics</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[covid_19_india.csv]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/corona-virus-covid-19-dashboard-on-dash/blob/main/Covid_19/AgeGroupDetails.csv" target="_blank" rel="noopener noreferrer" aria-label="View Covid_19/AgeGroupDetails.csv on GitHub">
+<title>View Covid_19/AgeGroupDetails.csv on GitHub</title>
+<g class="node default toneMint" id="repo-covid-dashboard-flowchart-node_age_data-10" transform="translate(791.4765625, 213.0999984741211)">
+<rect class="basic label-container" x="-80.14453125" y="-20.5" width="160.2890625" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Age</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> breakdown</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/corona-virus-covid-19-dashboard-on-dash/blob/main/gapminder.csv" target="_blank" rel="noopener noreferrer" aria-label="View gapminder.csv on GitHub">
+<title>View gapminder.csv on GitHub</title>
+<g class="node default toneMint" id="repo-covid-dashboard-flowchart-node_gap_data-11" transform="translate(791.4765625, 292.89999771118164)">
+<rect class="basic label-container" x="-83.5859375" y="-29.299999237060547" width="167.171875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Global</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> indicators</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[gapminder.csv]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<g class="node default toneBlue" id="repo-covid-dashboard-flowchart-node_visitor-12" transform="translate(71.26171875, 767.4999942779541)">
+<circle class="basic label-container" r="63.26171875" cx="0" cy="0"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Dashboard</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> user</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs/>
+<defs/>
+</svg>

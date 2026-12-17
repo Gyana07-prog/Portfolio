@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="repo-smartphone-dataset" class="flowchart" viewBox="-7 -7 768.0546875 476" role="graphics-document document" aria-roledescription="flowchart-v2">
+<g>
+<marker id="repo-smartphone-dataset_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-smartphone-dataset_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-smartphone-dataset_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto">
+<path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-smartphone-dataset_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto">
+<polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-smartphone-dataset_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-smartphone-dataset_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-smartphone-dataset_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-smartphone-dataset_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-smartphone-dataset_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-smartphone-dataset_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-smartphone-dataset_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+<path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-smartphone-dataset_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+<path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath"/>
+</marker>
+<g class="root">
+<g class="clusters">
+<g class="cluster" id="repo-smartphone-dataset-group_datasets">
+<rect x="496.4140625" y="8" width="249.640625" height="446"/>
+<g class="cluster-label" transform="translate(577.2109375, 8)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Dataset</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> files</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="cluster" id="repo-smartphone-dataset-group_cleaning">
+<rect x="154.1484375" y="13.5" width="227.4375" height="419.3999996185303"/>
+<g class="cluster-label" transform="translate(202.7265625, 13.5)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Cleaning</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> workflow</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+<g class="edgePaths">
+<path d="M74.023,231L80.701,231C87.378,231,100.732,231,114.086,231C127.44,231,140.794,231,150.555,231C160.315,231,166.482,231,169.565,231L172.648,231" id="repo-smartphone-dataset-L_node_analyst_node_notebook_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-smartphone-dataset_flowchart-v2-pointEnd)"/>
+<path d="M286.639,201.7L302.463,177C318.288,152.3,349.937,102.9,375.33,78.2C400.724,53.5,419.862,53.5,439,53.5C458.138,53.5,477.276,53.5,489.928,53.5C502.581,53.5,508.747,53.5,511.831,53.5L514.914,53.5" id="repo-smartphone-dataset-L_node_notebook_node_raw_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-smartphone-dataset_flowchart-v2-pointEnd)"/>
+<path d="M299.153,201.7L312.892,188.833C326.631,175.967,354.108,150.233,377.416,137.367C400.724,124.5,419.862,124.5,439,124.5C458.138,124.5,477.276,124.5,492.531,124.5C507.786,124.5,519.159,124.5,524.845,124.5L530.531,124.5" id="repo-smartphone-dataset-L_node_notebook_node_stage1_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-smartphone-dataset_flowchart-v2-pointEnd)"/>
+<path d="M359.086,202.524L362.836,201.353C366.586,200.183,374.086,197.841,387.405,196.671C400.724,195.5,419.862,195.5,439,195.5C458.138,195.5,477.276,195.5,491.643,195.5C506.01,195.5,515.607,195.5,520.405,195.5L525.203,195.5" id="repo-smartphone-dataset-L_node_notebook_node_stage2_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-smartphone-dataset_flowchart-v2-pointEnd)"/>
+<path d="M359.086,259.476L362.836,260.647C366.586,261.817,374.086,264.159,387.405,265.329C400.724,266.5,419.862,266.5,439,266.5C458.138,266.5,477.276,266.5,492.893,266.5C508.51,266.5,520.607,266.5,526.655,266.5L532.703,266.5" id="repo-smartphone-dataset-L_node_notebook_node_stage3_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-smartphone-dataset_flowchart-v2-pointEnd)"/>
+<path d="M299.153,260.3L312.892,273.167C326.631,286.033,354.108,311.767,377.416,324.633C400.724,337.5,419.862,337.5,439,337.5C458.138,337.5,477.276,337.5,491.189,337.5C505.103,337.5,513.792,337.5,518.136,337.5L522.48,337.5" id="repo-smartphone-dataset-L_node_notebook_node_stage4_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-smartphone-dataset_flowchart-v2-pointEnd)"/>
+<path d="M286.639,260.3L302.463,285C318.288,309.7,349.937,359.1,375.33,383.8C400.724,408.5,419.862,408.5,439,408.5C458.138,408.5,477.276,408.5,492.076,408.5C506.875,408.5,517.336,408.5,522.566,408.5L527.797,408.5" id="repo-smartphone-dataset-L_node_notebook_node_stage5_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-smartphone-dataset_flowchart-v2-pointEnd)"/>
+</g>
+<g class="edgeLabels">
+<g class="edgeLabel" transform="translate(114.0859375, 231)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-17.5625" y="0" width="35.125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">runs</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(439, 53.5)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-22.015625" y="0" width="44.03125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">reads</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(439, 124.5)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-34.9140625" y="0" width="69.828125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">produces</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(439, 195.5)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-34.9140625" y="0" width="69.828125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">produces</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(439, 266.5)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-34.9140625" y="0" width="69.828125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">produces</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(439, 337.5)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-34.9140625" y="0" width="69.828125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">produces</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(439, 408.5)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-34.9140625" y="0" width="69.828125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">produces</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+<g class="nodes">
+<a href="https://github.com/gyana07-prog/data-cleaning-on-smartphone-dataset/blob/main/Cleaning.ipynb" target="_blank" rel="noopener noreferrer" aria-label="View Cleaning.ipynb on GitHub">
+<title>View Cleaning.ipynb on GitHub</title>
+<g class="node default toneBlue" id="repo-smartphone-dataset-flowchart-node_notebook-0" transform="translate(267.8671875, 231)">
+<rect class="basic label-container" x="-91.21875" y="-29.299999237060547" width="182.4375" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Cleaning</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> notebook</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[Cleaning.ipynb]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/data-cleaning-on-smartphone-dataset/blob/main/smartphones%20-%20smartphones.csv" target="_blank" rel="noopener noreferrer" aria-label="View smartphones - smartphones.csv on GitHub">
+<title>View smartphones - smartphones.csv on GitHub</title>
+<g class="node default toneAmber" id="repo-smartphone-dataset-flowchart-node_raw-1" transform="translate(621.234375, 53.5)">
+<rect class="basic label-container" x="-102.3203125" y="-20.5" width="204.640625" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Raw</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> smartphone</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> data</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/data-cleaning-on-smartphone-dataset/blob/main/cleaned_smartphone_data1.csv" target="_blank" rel="noopener noreferrer" aria-label="View cleaned_smartphone_data1.csv on GitHub">
+<title>View cleaned_smartphone_data1.csv on GitHub</title>
+<g class="node default toneAmber" id="repo-smartphone-dataset-flowchart-node_stage1-2" transform="translate(621.234375, 124.5)">
+<rect class="basic label-container" x="-86.703125" y="-20.5" width="173.40625" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Initial</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> quality</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> fixes</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/data-cleaning-on-smartphone-dataset/blob/main/cleaned_smartphone_data2.csv" target="_blank" rel="noopener noreferrer" aria-label="View cleaned_smartphone_data2.csv on GitHub">
+<title>View cleaned_smartphone_data2.csv on GitHub</title>
+<g class="node default toneAmber" id="repo-smartphone-dataset-flowchart-node_stage2-3" transform="translate(621.234375, 195.5)">
+<rect class="basic label-container" x="-92.03125" y="-20.5" width="184.0625" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Processor</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> SIM</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/data-cleaning-on-smartphone-dataset/blob/main/cleaned_smartphone_data3.csv" target="_blank" rel="noopener noreferrer" aria-label="View cleaned_smartphone_data3.csv on GitHub">
+<title>View cleaned_smartphone_data3.csv on GitHub</title>
+<g class="node default toneAmber" id="repo-smartphone-dataset-flowchart-node_stage3-4" transform="translate(621.234375, 266.5)">
+<rect class="basic label-container" x="-84.53125" y="-20.5" width="169.0625" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">RAM</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> battery</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/data-cleaning-on-smartphone-dataset/blob/main/cleaned_smartphone_data4.csv" target="_blank" rel="noopener noreferrer" aria-label="View cleaned_smartphone_data4.csv on GitHub">
+<title>View cleaned_smartphone_data4.csv on GitHub</title>
+<g class="node default toneAmber" id="repo-smartphone-dataset-flowchart-node_stage4-5" transform="translate(621.234375, 337.5)">
+<rect class="basic label-container" x="-94.75390625" y="-20.5" width="189.5078125" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Display</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> camera</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/data-cleaning-on-smartphone-dataset/blob/main/cleaned_smartphone_data5.csv" target="_blank" rel="noopener noreferrer" aria-label="View cleaned_smartphone_data5.csv on GitHub">
+<title>View cleaned_smartphone_data5.csv on GitHub</title>
+<g class="node default toneAmber" id="repo-smartphone-dataset-flowchart-node_stage5-6" transform="translate(621.234375, 408.5)">
+<rect class="basic label-container" x="-89.4375" y="-20.5" width="178.875" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Final</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> cleaned</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> data</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<g class="node default toneIndigo" id="repo-smartphone-dataset-flowchart-node_analyst-7" transform="translate(41.01171875, 231)">
+<circle class="basic label-container" r="33.01171875" cx="0" cy="0"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Analyst</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs/>
+<defs/>
+</svg>

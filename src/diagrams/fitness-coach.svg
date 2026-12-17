@@ -1,0 +1,732 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="repo-fitness-coach" class="flowchart" viewBox="-7 -7 1897.0390625 1564.222412109375" role="graphics-document document" aria-roledescription="flowchart-v2">
+<g>
+<marker id="repo-fitness-coach_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-fitness-coach_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-fitness-coach_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto">
+<path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-fitness-coach_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto">
+<polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-fitness-coach_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-fitness-coach_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-fitness-coach_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-fitness-coach_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-fitness-coach_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-fitness-coach_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-fitness-coach_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+<path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-fitness-coach_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+<path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath"/>
+</marker>
+<g class="root">
+<g class="clusters">
+<g class="cluster" id="repo-fitness-coach-group_records">
+<rect x="816.109375" y="8" width="658.2734375" height="135.0224380493164"/>
+<g class="cluster-label" transform="translate(1083.08984375, 8)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Workout</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Records</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="cluster" id="repo-fitness-coach-group_coaching">
+<rect x="816.109375" y="788.1724338531494" width="658.2734375" height="200.0499973297119"/>
+<g class="cluster-label" transform="translate(1089.1015625, 788.1724338531494)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Voice</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Coaching</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="cluster" id="repo-fitness-coach-group_vision">
+<rect x="816.109375" y="1008.2224311828613" width="1058.9296875" height="533.9999923706055"/>
+<g class="cluster-label" transform="translate(1247.30078125, 1008.2224311828613)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Pose</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Exercise</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Analysis</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="cluster" id="repo-fitness-coach-group_app">
+<rect x="8" y="163.0224380493164" width="1867.0390625" height="605.149995803833"/>
+<g class="cluster-label" transform="translate(880.48046875, 163.0224380493164)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">App</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Session</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+<g class="edgePaths">
+<path d="M443.674,940.92L415.086,907.045C386.498,873.171,329.321,805.421,276.821,742.867C224.321,680.313,176.498,622.954,152.586,594.274L128.674,565.595" id="repo-fitness-coach-L_node_user_node_streamlit_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M508.047,1266.422L538.784,1266.422C569.521,1266.422,630.995,1266.422,682.339,1266.422C733.682,1266.422,774.896,1266.422,800.257,1266.422C825.617,1266.422,835.125,1266.422,839.879,1266.422L844.633,1266.422" id="repo-fitness-coach-L_node_webcam_node_video_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M117.494,503.922L143.269,456.156C169.044,408.389,220.594,312.856,265.353,265.089C310.111,217.322,348.077,217.322,367.06,217.322L386.043,217.322" id="repo-fitness-coach-L_node_streamlit_node_login_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M550.207,217.322L573.917,217.322C597.628,217.322,645.048,217.322,689.365,217.322C733.682,217.322,774.896,217.322,811.482,197.622C848.069,177.921,880.029,138.519,896.009,118.819L911.989,99.118" id="repo-fitness-coach-L_node_login_node_repository_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M122.838,503.922L147.722,469.456C172.607,434.989,222.376,366.056,265.806,331.589C309.237,297.122,346.329,297.122,364.876,297.122L383.422,297.122" id="repo-fitness-coach-L_node_streamlit_node_session_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M172.867,520.486L189.413,517.525C205.96,514.565,239.052,508.644,288.595,505.683C338.138,502.722,404.132,502.722,474.186,502.722C544.24,502.722,618.354,502.722,676.018,502.722C733.682,502.722,774.896,502.722,814.674,502.722C854.452,502.722,892.794,502.722,944.859,502.722C996.923,502.722,1062.71,502.722,1131.288,502.722C1199.866,502.722,1271.236,502.722,1328.883,502.722C1386.531,502.722,1430.457,502.722,1468.445,502.722C1506.432,502.722,1538.482,502.722,1569.873,505.201C1601.264,507.68,1631.998,512.638,1647.364,515.116L1662.731,517.595" id="repo-fitness-coach-L_node_streamlit_node_workout_config_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M133.638,503.922L156.723,482.756C179.807,461.589,225.976,419.256,266.934,398.089C307.892,376.922,343.639,376.922,361.513,376.922L379.387,376.922" id="repo-fitness-coach-L_node_streamlit_node_ui_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M156.268,503.922L175.581,493.556C194.894,483.189,233.519,462.456,285.829,452.089C338.138,441.722,404.132,441.722,474.186,441.722C544.24,441.722,618.354,441.722,676.018,441.722C733.682,441.722,774.896,441.722,813.401,384.74C851.906,327.757,887.702,213.792,905.601,156.81L923.499,99.827" id="repo-fitness-coach-L_node_streamlit_node_repository_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M1023.664,75.511L1041.136,75.511C1058.608,75.511,1093.552,75.511,1135.1,75.511C1176.648,75.511,1224.801,75.511,1248.877,75.511L1272.953,75.511" id="repo-fitness-coach-L_node_repository_node_database_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M139.25,562.522L161.399,579.797C183.548,597.072,227.846,631.622,282.992,648.897C338.138,666.172,404.132,666.172,474.186,666.172C544.24,666.172,618.354,666.172,676.018,666.172C733.682,666.172,774.896,666.172,813.894,762.143C852.891,858.113,889.673,1050.053,908.064,1146.024L926.455,1241.994" id="repo-fitness-coach-L_node_streamlit_node_video_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M950.158,1245.922L979.881,1213.889C1009.604,1181.856,1069.05,1117.789,1122.75,1085.756C1176.449,1053.722,1224.402,1053.722,1248.379,1053.722L1272.355,1053.722" id="repo-fitness-coach-L_node_video_node_pose_model_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M961.58,1245.922L989.399,1227.189C1017.218,1208.456,1072.857,1170.989,1122.966,1152.256C1173.076,1133.522,1217.655,1133.522,1239.945,1133.522L1262.234,1133.522" id="repo-fitness-coach-L_node_video_node_squat_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M1013.641,1247.903L1032.783,1243.606C1051.926,1239.31,1090.211,1230.716,1130.161,1226.419C1170.112,1222.122,1211.728,1222.122,1232.536,1222.122L1253.344,1222.122" id="repo-fitness-coach-L_node_video_node_pushup_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M1013.641,1284.942L1032.783,1289.238C1051.926,1293.535,1090.211,1302.129,1128.605,1306.426C1167,1310.722,1205.504,1310.722,1224.756,1310.722L1244.008,1310.722" id="repo-fitness-coach-L_node_video_node_curl_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M961.58,1286.922L989.399,1305.656C1017.218,1324.389,1072.857,1361.856,1117.482,1380.589C1162.107,1399.322,1195.717,1399.322,1212.523,1399.322L1229.328,1399.322" id="repo-fitness-coach-L_node_video_node_press_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M949.402,1286.922L979.251,1320.422C1009.1,1353.922,1068.798,1420.922,1120.713,1454.422C1172.628,1487.922,1216.759,1487.922,1238.825,1487.922L1260.891,1487.922" id="repo-fitness-coach-L_node_video_node_lunge_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M1418.977,1133.522L1428.211,1133.522C1437.445,1133.522,1455.914,1133.522,1481.173,1133.522C1506.432,1133.522,1538.482,1133.522,1580.322,1157.717C1622.163,1181.911,1673.795,1230.299,1699.611,1254.493L1725.427,1278.687" id="repo-fitness-coach-L_node_squat_node_base_0" class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M1427.867,1222.122L1435.62,1222.122C1443.372,1222.122,1458.878,1222.122,1482.655,1222.122C1506.432,1222.122,1538.482,1222.122,1574.995,1231.723C1611.507,1241.323,1652.483,1260.524,1672.971,1270.125L1693.459,1279.725" id="repo-fitness-coach-L_node_pushup_node_base_0" class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M1437.203,1310.722L1443.4,1310.722C1449.596,1310.722,1461.99,1310.722,1484.211,1310.722C1506.432,1310.722,1538.482,1310.722,1570.236,1310.722C1601.99,1310.722,1633.448,1310.722,1649.177,1310.722L1664.906,1310.722" id="repo-fitness-coach-L_node_curl_node_base_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M1451.883,1399.322L1455.633,1399.322C1459.383,1399.322,1466.883,1399.322,1486.658,1399.322C1506.432,1399.322,1538.482,1399.322,1574.995,1389.722C1611.507,1380.122,1652.483,1360.921,1672.971,1351.32L1693.459,1341.72" id="repo-fitness-coach-L_node_press_node_base_0" class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M1420.32,1487.922L1429.331,1487.922C1438.341,1487.922,1456.362,1487.922,1481.397,1487.922C1506.432,1487.922,1538.482,1487.922,1580.322,1463.728C1622.163,1439.534,1673.795,1391.146,1699.611,1366.952L1725.427,1342.758" id="repo-fitness-coach-L_node_lunge_node_base_0" class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M172.867,544.56L189.413,547.196C205.96,549.831,239.052,555.102,271.478,557.737C303.904,560.372,335.663,560.372,351.542,560.372L367.422,560.372" id="repo-fitness-coach-L_node_streamlit_node_metrics_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M511.673,589.672L541.805,610.922C571.938,632.172,632.203,674.672,682.943,695.922C733.682,717.172,774.896,717.172,813.822,804.645C852.747,892.117,889.386,1067.062,907.705,1154.535L926.024,1242.007" id="repo-fitness-coach-L_node_metrics_node_video_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M568.828,553.603L589.435,552.189C610.042,550.776,651.255,547.949,692.469,546.536C733.682,545.122,774.896,545.122,814.674,545.122C854.452,545.122,892.794,545.122,944.859,545.122C996.923,545.122,1062.71,545.122,1131.288,545.122C1199.866,545.122,1271.236,545.122,1328.883,545.122C1386.531,545.122,1430.457,545.122,1468.445,545.122C1506.432,545.122,1538.482,545.122,1569.866,544.156C1601.25,543.189,1631.969,541.256,1647.328,540.289L1662.688,539.322" id="repo-fitness-coach-L_node_metrics_node_workout_config_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M544.029,531.072L568.769,521.264C593.509,511.456,642.989,491.839,688.336,482.031C733.682,472.222,774.896,472.222,813.498,410.161C852.099,348.099,888.089,223.976,906.084,161.915L924.079,99.853" id="repo-fitness-coach-L_node_metrics_node_repository_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M568.828,567.986L589.435,569.575C610.042,571.165,651.255,574.344,692.469,575.933C733.682,577.522,774.896,577.522,812.643,624.03C850.391,670.538,884.673,763.554,901.814,810.061L918.955,856.569" id="repo-fitness-coach-L_node_metrics_node_voice_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M156.001,562.522L175.358,572.964C194.716,583.406,233.43,604.289,285.784,614.731C338.138,625.172,404.132,625.172,474.186,625.172C544.24,625.172,618.354,625.172,676.018,625.172C733.682,625.172,774.896,625.172,812.284,663.753C849.672,702.333,883.234,779.494,900.015,818.074L916.797,856.654" id="repo-fitness-coach-L_node_streamlit_node_voice_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M1020.957,869.461L1038.88,865.438C1056.803,861.415,1092.65,853.369,1135.061,849.346C1177.471,845.322,1226.447,845.322,1250.934,845.322L1275.422,845.322" id="repo-fitness-coach-L_node_voice_node_llm_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M1020.957,909.784L1038.88,913.807C1056.803,917.83,1092.65,925.876,1132.838,929.899C1173.026,933.922,1217.556,933.922,1239.821,933.922L1262.086,933.922" id="repo-fitness-coach-L_node_voice_node_tts_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M1405.789,840.528L1417.221,839.66C1428.654,838.793,1451.518,837.058,1478.975,805.14C1506.432,773.222,1538.482,711.122,1577.478,666.004C1616.473,620.885,1662.415,592.749,1685.386,578.68L1708.357,564.612" id="repo-fitness-coach-L_node_llm_node_workout_config_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M1405.789,852.419L1417.221,853.703C1428.654,854.987,1451.518,857.554,1478.975,858.838C1506.432,860.122,1538.482,860.122,1577.298,860.203C1616.115,860.284,1661.698,860.446,1684.49,860.527L1707.281,860.608" id="repo-fitness-coach-L_node_llm_node_groq_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M1419.125,933.922L1428.335,933.922C1437.544,933.922,1455.964,933.922,1481.198,933.922C1506.432,933.922,1538.482,933.922,1576.036,934.003C1613.591,934.084,1656.651,934.246,1678.181,934.327L1699.711,934.407" id="repo-fitness-coach-L_node_tts_node_google_tts_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+<path d="M132.24,562.522L155.558,584.881C178.875,607.239,225.51,651.956,277.447,714.153C329.384,776.35,386.624,856.028,415.243,895.866L443.863,935.705" id="repo-fitness-coach-L_node_streamlit_node_user_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-fitness-coach_flowchart-v2-pointEnd)"/>
+</g>
+<g class="edgeLabels">
+<g class="edgeLabel" transform="translate(284.37075, 752.15941)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-18.8984375" y="0" width="37.796875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">uses</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(692.46875, 1266.4224281311035)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-57.125" y="0" width="114.25" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">streams</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> frames</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(272.14453125, 217.32243728637695)">
+<g class="label" transform="translate(-0.05078125, -10.5)">
+<g>
+<rect class="background" x="-48.25" y="0" width="96.6015625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">renders</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> login</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(692.46875, 217.32243728637695)">
+<g class="label" transform="translate(-0.33203125, -10.5)">
+<g>
+<rect class="background" x="-74.484375" y="0" width="149.6328125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">finds</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> or</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> creates</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> user</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(272.14453125, 297.1224365234375)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-54.03125" y="0" width="108.15625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">initializes</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> state</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(931.13671875, 502.7224349975586)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-82.0546875" y="0" width="164.109375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">reads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> exercise</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> options</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(272.14453125, 376.92243576049805)">
+<g class="label" transform="translate(-0.05078125, -10.5)">
+<g>
+<rect class="background" x="-46.0234375" y="0" width="92.1484375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">loads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> styling</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(470.125, 441.7224349975586)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-72.265625" y="0" width="144.53125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">initializes</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> reads</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1128.49609375, 75.5112190246582)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-60.703125" y="0" width="121.40625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">reads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> writes</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(470.125, 666.1724338531494)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-69.5859375" y="0" width="139.171875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">starts</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> video</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> stream</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1128.49609375, 1053.7224311828613)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-45.140625" y="0" width="90.28125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">loads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> model</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1128.49609375, 1133.5224304199219)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-66.921875" y="0" width="133.84375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">dispatches</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> frames</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1128.49609375, 1222.122428894043)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-66.921875" y="0" width="133.84375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">dispatches</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> frames</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1128.49609375, 1310.722427368164)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-66.921875" y="0" width="133.84375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">dispatches</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> frames</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1128.49609375, 1399.3224258422852)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-66.921875" y="0" width="133.84375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">dispatches</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> frames</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1128.49609375, 1487.9224243164062)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-66.921875" y="0" width="133.84375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">dispatches</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> frames</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1570.53125, 1133.5224304199219)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-27.7890625" y="0" width="55.578125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">inherits</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1570.53125, 1222.122428894043)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-27.7890625" y="0" width="55.578125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">inherits</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1570.53125, 1310.722427368164)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-27.7890625" y="0" width="55.578125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">inherits</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1570.53125, 1399.3224258422852)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-27.7890625" y="0" width="55.578125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">inherits</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1570.53125, 1487.9224243164062)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-27.7890625" y="0" width="55.578125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">inherits</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(272.14453125, 560.3724346160889)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-55.8046875" y="0" width="111.609375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">syncs</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> progress</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(692.46875, 717.1724338531494)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-101.140625" y="0" width="202.28125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">sets</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> exercise,</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> reads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> metrics</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1128.49609375, 545.1224346160889)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-71.796875" y="0" width="143.59375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">selects</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> metric</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> fields</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(692.46875, 472.2224349975586)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-78.9296875" y="0" width="157.859375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">saves</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> completed</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> sets</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(692.46875, 577.5224342346191)">
+<g class="label" transform="translate(-0.49609375, -10.5)">
+<g>
+<rect class="background" x="-89.1796875" y="0" width="179.3515625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">requests</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> event</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> feedback</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(470.125, 625.1724338531494)">
+<g class="label" transform="translate(-0.49609375, -10.5)">
+<g>
+<rect class="background" x="-97.6171875" y="0" width="196.2265625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">requests</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> workout</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> feedback</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1128.49609375, 845.3224334716797)">
+<g class="label" transform="translate(-0.27734375, -10.5)">
+<g>
+<rect class="background" x="-82.0546875" y="0" width="164.6640625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">requests</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> coaching</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> text</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1128.49609375, 933.9224319458008)">
+<g class="label" transform="translate(-0.05078125, -10.5)">
+<g>
+<rect class="background" x="-78.046875" y="0" width="156.1953125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">converts</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> text</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> to</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> audio</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1544.66097, 699.14944)">
+<g class="label" transform="translate(-0.2734375, -10.5)">
+<g>
+<rect class="background" x="-46.0234375" y="0" width="92.59375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">uses</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> prompt</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1570.53125, 860.1224327087402)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-73.6015625" y="0" width="147.296875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">requests</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> completion</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1570.53125, 933.9224319458008)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-65.609375" y="0" width="131.3125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">generates</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> speech</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(302.62685, 739.10387)">
+<g class="label" transform="translate(-0.05078125, -10.5)">
+<g>
+<rect class="background" x="-76.7265625" y="0" width="153.5546875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">plays</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> coaching</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> audio</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+<g class="nodes">
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/main.py" target="_blank" rel="noopener noreferrer" aria-label="View main.py on GitHub">
+<title>View main.py on GitHub</title>
+<g class="node default toneBlue" id="repo-fitness-coach-flowchart-node_streamlit-0" transform="translate(101.68359375, 533.2224349975586)">
+<rect class="basic label-container" x="-71.18359375" y="-29.299999237060547" width="142.3671875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Streamlit</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> app</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[main.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/services/auth/login_wall.py" target="_blank" rel="noopener noreferrer" aria-label="View services/auth/login_wall.py on GitHub">
+<title>View services/auth/login_wall.py on GitHub</title>
+<g class="node default toneBlue" id="repo-fitness-coach-flowchart-node_login-1" transform="translate(470.125, 217.32243728637695)">
+<rect class="basic label-container" x="-80.08203125" y="-29.299999237060547" width="160.1640625" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Username</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> login</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[login_wall.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/services/state/session_defaults.py" target="_blank" rel="noopener noreferrer" aria-label="View services/state/session_defaults.py on GitHub">
+<title>View services/state/session_defaults.py on GitHub</title>
+<g class="node default toneBlue" id="repo-fitness-coach-flowchart-node_session-2" transform="translate(470.125, 297.1224365234375)">
+<rect class="basic label-container" x="-82.703125" y="-20.5" width="165.40625" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Session</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> defaults</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/services/config/workout_config.py" target="_blank" rel="noopener noreferrer" aria-label="View services/config/workout_config.py on GitHub">
+<title>View services/config/workout_config.py on GitHub</title>
+<g class="node default toneBlue" id="repo-fitness-coach-flowchart-node_workout_config-3" transform="translate(1759.609375, 533.2224349975586)">
+<rect class="basic label-container" x="-92.9296875" y="-29.299999237060547" width="185.859375" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Workout</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> config</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[workout_config.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/services/ui/style_loader.py" target="_blank" rel="noopener noreferrer" aria-label="View services/ui/style_loader.py on GitHub">
+<title>View services/ui/style_loader.py on GitHub</title>
+<g class="node default toneBlue" id="repo-fitness-coach-flowchart-node_ui-4" transform="translate(470.125, 376.92243576049805)">
+<rect class="basic label-container" x="-86.73828125" y="-29.299999237060547" width="173.4765625" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Custom</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> UI</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> styling</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[style_loader.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/services/tracking/metrics.py" target="_blank" rel="noopener noreferrer" aria-label="View services/tracking/metrics.py on GitHub">
+<title>View services/tracking/metrics.py on GitHub</title>
+<g class="node default toneBlue" id="repo-fitness-coach-flowchart-node_metrics-5" transform="translate(470.125, 560.3724346160889)">
+<rect class="basic label-container" x="-98.703125" y="-29.299999237060547" width="197.40625" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Metrics</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> progress</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[metrics.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/services/vision/exercise_video_processor.py" target="_blank" rel="noopener noreferrer" aria-label="View services/vision/exercise_video_processor.py on GitHub">
+<title>View services/vision/exercise_video_processor.py on GitHub</title>
+<g class="node default toneAmber" id="repo-fitness-coach-flowchart-node_video-6" transform="translate(931.13671875, 1266.4224281311035)">
+<rect class="basic label-container" x="-82.50390625" y="-20.5" width="165.0078125" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Video</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> processor</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/ml_models/pose_landmarker_full.task" target="_blank" rel="noopener noreferrer" aria-label="View ml_models/pose_landmarker_full.task on GitHub">
+<title>View ml_models/pose_landmarker_full.task on GitHub</title>
+<g class="node default toneAmber" id="repo-fitness-coach-flowchart-node_pose_model-7" transform="translate(1342.60546875, 1053.7224311828613)">
+<rect class="basic label-container" x="-66.25" y="-20.5" width="132.5" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Pose</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> model</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/core/base_exercise.py" target="_blank" rel="noopener noreferrer" aria-label="View core/base_exercise.py on GitHub">
+<title>View core/base_exercise.py on GitHub</title>
+<g class="node default toneAmber" id="repo-fitness-coach-flowchart-node_base-8" transform="translate(1759.609375, 1310.722427368164)">
+<rect class="basic label-container" x="-90.703125" y="-29.299999237060547" width="181.40625" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Exercise</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> base</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[base_exercise.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/detectors/squat.py" target="_blank" rel="noopener noreferrer" aria-label="View detectors/squat.py on GitHub">
+<title>View detectors/squat.py on GitHub</title>
+<g class="node default toneAmber" id="repo-fitness-coach-flowchart-node_squat-9" transform="translate(1342.60546875, 1133.5224304199219)">
+<rect class="basic label-container" x="-76.37109375" y="-29.299999237060547" width="152.7421875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Squat</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> detector</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[squat.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/detectors/pushup.py" target="_blank" rel="noopener noreferrer" aria-label="View detectors/pushup.py on GitHub">
+<title>View detectors/pushup.py on GitHub</title>
+<g class="node default toneAmber" id="repo-fitness-coach-flowchart-node_pushup-10" transform="translate(1342.60546875, 1222.122428894043)">
+<rect class="basic label-container" x="-85.26171875" y="-29.299999237060547" width="170.5234375" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Push-up</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> detector</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[pushup.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/detectors/biceps_curl.py" target="_blank" rel="noopener noreferrer" aria-label="View detectors/biceps_curl.py on GitHub">
+<title>View detectors/biceps_curl.py on GitHub</title>
+<g class="node default toneAmber" id="repo-fitness-coach-flowchart-node_curl-11" transform="translate(1342.60546875, 1310.722427368164)">
+<rect class="basic label-container" x="-94.59765625" y="-29.299999237060547" width="189.1953125" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Biceps</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> curl</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> detector</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[biceps_curl.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/detectors/shoulder_press.py" target="_blank" rel="noopener noreferrer" aria-label="View detectors/shoulder_press.py on GitHub">
+<title>View detectors/shoulder_press.py on GitHub</title>
+<g class="node default toneAmber" id="repo-fitness-coach-flowchart-node_press-12" transform="translate(1342.60546875, 1399.3224258422852)">
+<rect class="basic label-container" x="-109.27734375" y="-29.299999237060547" width="218.5546875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Shoulder</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> press</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> detector</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[shoulder_press.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/detectors/lunges.py" target="_blank" rel="noopener noreferrer" aria-label="View detectors/lunges.py on GitHub">
+<title>View detectors/lunges.py on GitHub</title>
+<g class="node default toneAmber" id="repo-fitness-coach-flowchart-node_lunge-13" transform="translate(1342.60546875, 1487.9224243164062)">
+<rect class="basic label-container" x="-77.71484375" y="-29.299999237060547" width="155.4296875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Lunge</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> detector</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[lunges.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/services/coaching/voice_pipeline.py" target="_blank" rel="noopener noreferrer" aria-label="View services/coaching/voice_pipeline.py on GitHub">
+<title>View services/coaching/voice_pipeline.py on GitHub</title>
+<g class="node default toneMint" id="repo-fitness-coach-flowchart-node_voice-14" transform="translate(931.13671875, 889.6224327087402)">
+<rect class="basic label-container" x="-89.8203125" y="-29.299999237060547" width="179.640625" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Voice</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> pipeline</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[voice_pipeline.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/services/coaching/llm.py" target="_blank" rel="noopener noreferrer" aria-label="View services/coaching/llm.py on GitHub">
+<title>View services/coaching/llm.py on GitHub</title>
+<g class="node default toneMint" id="repo-fitness-coach-flowchart-node_llm-15" transform="translate(1342.60546875, 845.3224334716797)">
+<rect class="basic label-container" x="-63.18359375" y="-29.299999237060547" width="126.3671875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">LLM</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> coach</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[llm.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/services/coaching/tts.py" target="_blank" rel="noopener noreferrer" aria-label="View services/coaching/tts.py on GitHub">
+<title>View services/coaching/tts.py on GitHub</title>
+<g class="node default toneMint" id="repo-fitness-coach-flowchart-node_tts-16" transform="translate(1342.60546875, 933.9224319458008)">
+<rect class="basic label-container" x="-76.51953125" y="-29.299999237060547" width="153.0390625" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Text-to-speech</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[tts.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/services/persistence/exercise_repository.py" target="_blank" rel="noopener noreferrer" aria-label="View services/persistence/exercise_repository.py on GitHub">
+<title>View services/persistence/exercise_repository.py on GitHub</title>
+<g class="node default toneRose" id="repo-fitness-coach-flowchart-node_repository-17" transform="translate(931.13671875, 75.5112190246582)">
+<rect class="basic label-container" x="-92.52734375" y="-20.5" width="185.0546875" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Exercise</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> repository</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/realtime-fitness-coach-ai-trainer/blob/main/data.db" target="_blank" rel="noopener noreferrer" aria-label="View data.db on GitHub">
+<title>View data.db on GitHub</title>
+<g class="node default toneRose" id="repo-fitness-coach-flowchart-node_database-18" transform="translate(1342.60546875, 75.5112190246582)">
+<path d="M0,12.807480110951932 a65.65234375,12.807480110951932 0,0,0 131.3046875,0 a65.65234375,12.807480110951932 0,0,0 -131.3046875,0 l0,59.40747858507302 a65.65234375,12.807480110951932 0,0,0 131.3046875,0 l0,-59.40747858507302" class="basic label-container outer-path" transform="translate(-65.65234375, -42.51121940348844)"/>
+<g class="label" transform="translate(-0.05078125, -11.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">SQLite</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> database</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[data.db]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<g class="node default toneBlue" id="repo-fitness-coach-flowchart-node_user-19" transform="translate(470.125, 972.2614936828613)">
+<circle class="basic label-container" r="41.01171875" cx="0" cy="0"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Gym</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> user</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="node default toneIndigo" id="repo-fitness-coach-flowchart-node_webcam-20" transform="translate(470.125, 1266.4224281311035)">
+<circle class="basic label-container" r="37.921875" cx="0" cy="0"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Webcam</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="node default toneIndigo" id="repo-fitness-coach-flowchart-node_groq-21" transform="translate(1759.609375, 860.1224327087402)">
+<polygon points="7.25,0 90.40625,0 97.65625,-14.5 90.40625,-29 7.25,-29 0,-14.5" class="label-container" transform="translate(-48.828125,14.5)"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Groq</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> LLM</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="node default toneIndigo" id="repo-fitness-coach-flowchart-node_google_tts-22" transform="translate(1759.609375, 933.9224319458008)">
+<polygon points="7.25,0 105.546875,0 112.796875,-14.5 105.546875,-29 7.25,-29 0,-14.5" class="label-container" transform="translate(-56.3984375,14.5)"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Google</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> TTS</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs/>
+<defs/>
+</svg>

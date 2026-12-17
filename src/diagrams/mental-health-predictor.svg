@@ -1,0 +1,425 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="repo-mental-health-predictor" class="flowchart" viewBox="-7 -7 1947.84375 856.7999877929688" role="graphics-document document" aria-roledescription="flowchart-v2">
+<g>
+<marker id="repo-mental-health-predictor_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-mental-health-predictor_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-mental-health-predictor_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto">
+<path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-mental-health-predictor_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto">
+<polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-mental-health-predictor_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-mental-health-predictor_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-mental-health-predictor_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-mental-health-predictor_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-mental-health-predictor_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-mental-health-predictor_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-mental-health-predictor_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+<path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-mental-health-predictor_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+<path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath"/>
+</marker>
+<g class="root">
+<g class="clusters">
+<g class="cluster" id="repo-mental-health-predictor-group_artifacts">
+<rect x="204.8671875" y="589.1999931335449" width="1720.9765625" height="117"/>
+<g class="cluster-label" transform="translate(1010.15234375, 589.1999931335449)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Model</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> data</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="cluster" id="repo-mental-health-predictor-group_modeling">
+<rect x="545.1796875" y="726.1999931335449" width="1046.3046875" height="108.5999984741211"/>
+<g class="cluster-label" transform="translate(998.234375, 726.1999931335449)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Model</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> development</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="cluster" id="repo-mental-health-predictor-group_backend">
+<rect x="944.953125" y="8" width="646.53125" height="374.3999938964844"/>
+<g class="cluster-label" transform="translate(1217.9609375, 8)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Prediction</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> API</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="cluster" id="repo-mental-health-predictor-group_frontend">
+<rect x="204.8671875" y="402.3999938964844" width="980.7265625" height="166.79999923706055"/>
+<g class="cluster-label" transform="translate(624.4765625, 402.3999938964844)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Browser</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> experience</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+<g class="edgePaths">
+<path d="M75.711,473.9L86.474,473.9C97.237,473.9,118.763,473.9,140.289,473.9C161.815,473.9,183.341,473.9,199.757,473.9C216.172,473.9,227.477,473.9,233.129,473.9L238.781,473.9" id="repo-mental-health-predictor-L_node_student_node_input_form_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-mental-health-predictor_flowchart-v2-pointEnd)"/>
+<path d="M372.594,473.9L388.26,473.9C403.927,473.9,435.26,473.9,464.025,473.9C492.789,473.9,518.984,473.9,535.165,473.9C551.346,473.9,557.513,473.9,560.596,473.9L563.68,473.9" id="repo-mental-health-predictor-L_node_input_form_node_browser_logic_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-mental-health-predictor_flowchart-v2-pointEnd)"/>
+<path d="M771.422,451.758L785.883,448.615C800.344,445.472,829.266,439.186,858.188,436.043C887.109,432.9,916.031,432.9,947.773,398.761C979.514,364.623,1014.075,296.346,1031.355,262.207L1048.636,228.069" id="repo-mental-health-predictor-L_node_browser_logic_node_api_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-mental-health-predictor_flowchart-v2-pointEnd)"/>
+<path d="M1091.8,165.9L1107.432,148.633C1123.065,131.367,1154.329,96.833,1186.868,79.567C1219.406,62.3,1253.219,62.3,1286.429,62.3C1319.639,62.3,1352.247,62.3,1368.551,62.3L1384.855,62.3" id="repo-mental-health-predictor-L_node_api_node_request_validation_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-mental-health-predictor_flowchart-v2-pointEnd)"/>
+<path d="M1142.188,166.881L1149.422,164.218C1156.656,161.554,1171.125,156.227,1195.266,153.564C1219.406,150.9,1253.219,150.9,1287.763,150.9C1322.307,150.9,1357.583,150.9,1375.221,150.9L1392.859,150.9" id="repo-mental-health-predictor-L_node_api_node_feature_shaping_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-mental-health-predictor_flowchart-v2-pointEnd)"/>
+<path d="M1142.188,223.519L1149.422,226.182C1156.656,228.846,1171.125,234.173,1195.266,236.836C1219.406,239.5,1253.219,239.5,1287.912,239.5C1322.605,239.5,1358.18,239.5,1375.967,239.5L1393.754,239.5" id="repo-mental-health-predictor-L_node_api_node_inference_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-mental-health-predictor_flowchart-v2-pointEnd)"/>
+<path d="M1559.699,239.5L1564.997,239.5C1570.294,239.5,1580.889,239.5,1598.729,304.117C1616.568,368.733,1641.651,497.967,1666.082,565.054C1690.512,632.141,1714.29,637.081,1726.179,639.552L1738.068,642.022" id="repo-mental-health-predictor-L_node_inference_node_trained_model_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-mental-health-predictor_flowchart-v2-pointEnd)"/>
+<path d="M1097.587,224.5L1112.255,237.8C1126.922,251.1,1156.258,277.7,1187.832,291C1219.406,304.3,1253.219,304.3,1288.066,306.527C1322.913,308.755,1358.794,313.21,1376.734,315.437L1394.675,317.665" id="repo-mental-health-predictor-L_node_api_node_score_response_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-mental-health-predictor_flowchart-v2-pointEnd)"/>
+<path d="M1398.645,335.265L1380.042,336.929C1361.44,338.593,1324.236,341.922,1288.727,375.827C1253.219,409.733,1219.406,474.217,1182.447,506.458C1145.487,538.7,1105.38,538.7,1065.273,538.7C1025.167,538.7,985.06,538.7,950.546,538.7C916.031,538.7,887.109,538.7,856.055,533C825.001,527.3,791.814,515.9,775.221,510.2L758.628,504.5" id="repo-mental-health-predictor-L_node_score_response_node_browser_logic_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-mental-health-predictor_flowchart-v2-pointEnd)"/>
+<path d="M771.422,473.9L785.883,473.9C800.344,473.9,829.266,473.9,858.188,473.9C887.109,473.9,916.031,473.9,933.576,473.9C951.12,473.9,957.286,473.9,960.37,473.9L963.453,473.9" id="repo-mental-health-predictor-L_node_browser_logic_node_presentation_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-mental-health-predictor_flowchart-v2-pointEnd)"/>
+<path d="M388.008,647.7L401.105,647.7C414.203,647.7,440.398,647.7,466.594,647.7C492.789,647.7,518.984,647.7,547.781,664.463C576.579,681.227,607.977,714.754,623.677,731.517L639.376,748.28" id="repo-mental-health-predictor-L_node_dataset_node_notebook_workflow_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-mental-health-predictor_flowchart-v2-pointEnd)"/>
+<path d="M759.809,780.5L776.205,780.5C792.602,780.5,825.395,780.5,856.252,780.5C887.109,780.5,916.031,780.5,934.836,780.5C953.641,780.5,962.328,780.5,966.672,780.5L971.016,780.5" id="repo-mental-health-predictor-L_node_notebook_workflow_node_evaluation_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-mental-health-predictor_flowchart-v2-pointEnd)"/>
+<path d="M1155.531,780.5L1160.542,780.5C1165.552,780.5,1175.573,780.5,1197.49,780.5C1219.406,780.5,1253.219,780.5,1286.365,780.5C1319.51,780.5,1351.99,780.5,1368.229,780.5L1384.469,780.5" id="repo-mental-health-predictor-L_node_evaluation_node_export_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-mental-health-predictor_flowchart-v2-pointEnd)"/>
+<path d="M1568.984,780.5L1572.734,780.5C1576.484,780.5,1583.984,780.5,1600.276,761.783C1616.568,743.067,1641.651,705.633,1666.069,686.262C1690.486,666.89,1714.238,665.58,1726.114,664.925L1737.99,664.27" id="repo-mental-health-predictor-L_node_export_node_trained_model_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-mental-health-predictor_flowchart-v2-pointEnd)"/>
+</g>
+<g class="edgeLabels">
+<g class="edgeLabel" transform="translate(140.2890625, 473.8999938964844)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-42.03125" y="0" width="84.15625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">enters</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> data</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(466.59375, 473.8999938964844)">
+<g class="label" transform="translate(-0.2734375, -10.5)">
+<g>
+<rect class="background" x="-55.8125" y="0" width="112.171875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">handles</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> submit</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(858.1875, 432.8999938964844)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-63.8125" y="0" width="127.71875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">POSTs</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> prediction</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1287.03125, 62.29999923706055)">
+<g class="label" transform="translate(0.22265625, -10.5)">
+<g>
+<rect class="background" x="-63.484375" y="0" width="126.5234375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">validates</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> request</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1287.03125, 150.89999771118164)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-54.0390625" y="0" width="108.078125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">builds</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> features</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1268.54641, 239.5)">
+<g class="label" transform="translate(-0.27734375, -10.5)">
+<g>
+<rect class="background" x="-44.2421875" y="0" width="89.0390625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">calls</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> predict</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1633.40334, 455.4732)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-48.703125" y="0" width="97.5" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">uses</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> pipeline</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1287.03125, 304.2999954223633)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-48.6875" y="0" width="97.46875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">returns</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> score</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1065.2734375, 538.6999931335449)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-51.359375" y="0" width="102.8125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">delivers</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> score</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(858.1875, 473.8999938964844)">
+<g class="label" transform="translate(-0.5, -10.5)">
+<g>
+<rect class="background" x="-57.59375" y="0" width="116.1875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">updates</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> display</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(466.59375, 647.6999931335449)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-38.921875" y="0" width="77.9375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">loads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> data</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(867.41211, 780.49999)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-64.265625" y="0" width="128.53125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">evaluates</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> models</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1272, 780.49999)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-78.9375" y="0" width="157.875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">exports</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> trained</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> model</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1643.82316, 702.39174)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-52.703125" y="0" width="105.5" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">saves</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> pipeline</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+<g class="nodes">
+<a href="https://github.com/gyana07-prog/mental-health-predictor-ai/blob/main/index.html" target="_blank" rel="noopener noreferrer" aria-label="View index.html on GitHub">
+<title>View index.html on GitHub</title>
+<g class="node default toneBlue" id="repo-mental-health-predictor-flowchart-node_input_form-0" transform="translate(307.6875, 473.8999938964844)">
+<rect class="basic label-container" x="-64.90625" y="-29.299999237060547" width="129.8125" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Input</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> form</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[index.html]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/mental-health-predictor-ai/blob/main/script.js" target="_blank" rel="noopener noreferrer" aria-label="View script.js on GitHub">
+<title>View script.js on GitHub</title>
+<g class="node default toneBlue" id="repo-mental-health-predictor-flowchart-node_browser_logic-1" transform="translate(669.55078125, 473.8999938964844)">
+<rect class="basic label-container" x="-101.87109375" y="-29.299999237060547" width="203.7421875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Form</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> theme</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> logic</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[script.js]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/mental-health-predictor-ai/blob/main/style.css" target="_blank" rel="noopener noreferrer" aria-label="View style.css on GitHub">
+<title>View style.css on GitHub</title>
+<g class="node default toneBlue" id="repo-mental-health-predictor-flowchart-node_presentation-2" transform="translate(1065.2734375, 473.8999938964844)">
+<rect class="basic label-container" x="-97.8203125" y="-29.299999237060547" width="195.640625" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Responsive</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> score</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> UI</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[style.css]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/mental-health-predictor-ai/blob/main/main.py" target="_blank" rel="noopener noreferrer" aria-label="View main.py on GitHub">
+<title>View main.py on GitHub</title>
+<g class="node default toneAmber" id="repo-mental-health-predictor-flowchart-node_api-3" transform="translate(1065.2734375, 195.1999969482422)">
+<rect class="basic label-container" x="-76.9140625" y="-29.299999237060547" width="153.828125" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">FastAPI</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> routes</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[main.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/mental-health-predictor-ai/blob/main/main.py" target="_blank" rel="noopener noreferrer" aria-label="View main.py on GitHub">
+<title>View main.py on GitHub</title>
+<g class="node default toneAmber" id="repo-mental-health-predictor-flowchart-node_request_validation-4" transform="translate(1478.7265625, 62.29999923706055)">
+<rect class="basic label-container" x="-89.87109375" y="-29.299999237060547" width="179.7421875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Request</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> validation</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[main.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/mental-health-predictor-ai/blob/main/main.py" target="_blank" rel="noopener noreferrer" aria-label="View main.py on GitHub">
+<title>View main.py on GitHub</title>
+<g class="node default toneAmber" id="repo-mental-health-predictor-flowchart-node_feature_shaping-5" transform="translate(1478.7265625, 150.89999771118164)">
+<rect class="basic label-container" x="-81.8671875" y="-29.299999237060547" width="163.734375" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Feature</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> shaping</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[main.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/mental-health-predictor-ai/blob/main/main.py" target="_blank" rel="noopener noreferrer" aria-label="View main.py on GitHub">
+<title>View main.py on GitHub</title>
+<g class="node default toneAmber" id="repo-mental-health-predictor-flowchart-node_inference-6" transform="translate(1478.7265625, 239.49999618530273)">
+<rect class="basic label-container" x="-80.97265625" y="-29.299999237060547" width="161.9453125" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Model</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> inference</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[main.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/mental-health-predictor-ai/blob/main/main.py" target="_blank" rel="noopener noreferrer" aria-label="View main.py on GitHub">
+<title>View main.py on GitHub</title>
+<g class="node default toneAmber" id="repo-mental-health-predictor-flowchart-node_score_response-7" transform="translate(1478.7265625, 328.0999946594238)">
+<rect class="basic label-container" x="-80.08203125" y="-29.299999237060547" width="160.1640625" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Score</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> response</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[main.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/mental-health-predictor-ai/blob/main/ML_Project.ipynb" target="_blank" rel="noopener noreferrer" aria-label="View ML_Project.ipynb on GitHub">
+<title>View ML_Project.ipynb on GitHub</title>
+<g class="node default toneMint" id="repo-mental-health-predictor-flowchart-node_notebook_workflow-8" transform="translate(669.55078125, 780.4999923706055)">
+<rect class="basic label-container" x="-90.2578125" y="-29.299999237060547" width="180.515625" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">EDA</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> training</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[ML_Project.ipynb]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/mental-health-predictor-ai/blob/main/ML_Project.ipynb" target="_blank" rel="noopener noreferrer" aria-label="View ML_Project.ipynb on GitHub">
+<title>View ML_Project.ipynb on GitHub</title>
+<g class="node default toneMint" id="repo-mental-health-predictor-flowchart-node_evaluation-9" transform="translate(1065.2734375, 780.4999923706055)">
+<rect class="basic label-container" x="-90.2578125" y="-29.299999237060547" width="180.515625" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Model</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> evaluation</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[ML_Project.ipynb]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/mental-health-predictor-ai/blob/main/ML_Project.ipynb" target="_blank" rel="noopener noreferrer" aria-label="View ML_Project.ipynb on GitHub">
+<title>View ML_Project.ipynb on GitHub</title>
+<g class="node default toneMint" id="repo-mental-health-predictor-flowchart-node_export-10" transform="translate(1478.7265625, 780.4999923706055)">
+<rect class="basic label-container" x="-90.2578125" y="-29.299999237060547" width="180.515625" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Model</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> export</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[ML_Project.ipynb]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/mental-health-predictor-ai/blob/main/Student%20Social%20Media%20And%20Mental%20Health%20Impact.csv" target="_blank" rel="noopener noreferrer" aria-label="View Student Social Media And Mental Health Impact.csv on GitHub">
+<title>View Student Social Media And Mental Health Impact.csv on GitHub</title>
+<g class="node default toneRose" id="repo-mental-health-predictor-flowchart-node_dataset-11" transform="translate(307.6875, 647.6999931335449)">
+<rect class="basic label-container" x="-80.3203125" y="-20.5" width="160.640625" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Student</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> dataset</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/mental-health-predictor-ai/blob/main/Mental_Health_Model.pkl" target="_blank" rel="noopener noreferrer" aria-label="View Mental_Health_Model.pkl on GitHub">
+<title>View Mental_Health_Model.pkl on GitHub</title>
+<g class="node default toneRose" id="repo-mental-health-predictor-flowchart-node_trained_model-12" transform="translate(1822.6640625, 659.5999927520752)">
+<rect class="basic label-container" x="-80.6796875" y="-20.5" width="161.359375" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Trained</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> pipeline</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<g class="node default toneIndigo" id="repo-mental-health-predictor-flowchart-node_student-13" transform="translate(41.85546875, 473.8999938964844)">
+<circle class="basic label-container" r="33.85546875" cx="0" cy="0"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Student</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs/>
+<defs/>
+</svg>

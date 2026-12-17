@@ -1,0 +1,874 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="repo-genesis" class="flowchart" viewBox="-7 -7 3615.3828125 2319.025634765625" role="graphics-document document" aria-roledescription="flowchart-v2">
+<g>
+<marker id="repo-genesis_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-genesis_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-genesis_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto">
+<path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-genesis_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto">
+<polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-genesis_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-genesis_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-genesis_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-genesis_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-genesis_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-genesis_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-genesis_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+<path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath"/>
+</marker>
+<marker id="repo-genesis_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto">
+<path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath"/>
+</marker>
+<g class="root">
+<g class="clusters">
+<g class="cluster" id="repo-genesis-group_mlops_storage">
+<rect x="2034.4296875" y="8" width="1128.171875" height="314.0133514404297"/>
+<g class="cluster-label" transform="translate(2526.86328125, 8)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">MLOps</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Storage</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="cluster" id="repo-genesis-group_ml_agents">
+<rect x="1551.9296875" y="342.0133514404297" width="2041.453125" height="590.5466575622559"/>
+<g class="cluster-label" transform="translate(2496.39453125, 342.0133514404297)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">ML</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Agent</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Engine</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="cluster" id="repo-genesis-group_data_engine">
+<rect x="2034.4296875" y="952.5600090026855" width="275.40625" height="374.3999938964844"/>
+<g class="cluster-label" transform="translate(2128.05078125, 952.5600090026855)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Data</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Engine</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="cluster" id="repo-genesis-group_api_platform">
+<rect x="773.625" y="1346.96000289917" width="2388.9765625" height="567.4999980926514"/>
+<g class="cluster-label" transform="translate(1907.65234375, 1346.96000289917)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">FastAPI</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Platform</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="cluster" id="repo-genesis-group_frontend">
+<rect x="8" y="1934.4600009918213" width="998.796875" height="226.2999973297119"/>
+<g class="cluster-label" transform="translate(452.20703125, 1934.4600009918213)">
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">React</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Frontend</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+<g class="edgePaths">
+<path d="M179.771,2204.524L204.343,2182.78C228.914,2161.036,278.057,2117.548,317.731,2090.122C357.405,2062.696,387.611,2051.332,402.714,2045.65L417.816,2039.968" id="repo-genesis-L_node_user_actor_node_frontend_app_0" class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M590.203,2009.26L605.488,2009.26C620.773,2009.26,651.344,2009.26,681.914,2009.26C712.484,2009.26,743.055,2009.26,770.739,2018.577C798.423,2027.893,823.221,2046.527,835.62,2055.844L848.02,2065.16" id="repo-genesis-L_node_frontend_app_node_app_store_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M559.793,2104.64L580.146,2106.927C600.5,2109.213,641.207,2113.787,676.846,2116.073C712.484,2118.36,743.055,2118.36,761.543,2117.769C780.031,2117.179,786.437,2115.998,789.641,2115.407L792.844,2114.816" id="repo-genesis-L_node_api_client_node_app_store_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M559.793,2089.988L580.146,2087.334C600.5,2084.679,641.207,2079.369,676.846,2076.715C712.484,2074.06,743.055,2074.06,776.639,1984.522C810.224,1894.984,846.823,1715.908,865.122,1626.37L883.422,1536.832" id="repo-genesis-L_node_api_client_node_fastapi_entry_0" class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M245.719,1988.76L259.299,1988.76C272.879,1988.76,300.039,1988.76,326.537,1990.297C353.035,1991.835,378.872,1994.91,391.79,1996.447L404.708,1997.985" id="repo-genesis-L_node_common_ui_node_frontend_app_0" class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M900.497,1532.913L918.214,1583.379C935.93,1633.846,971.364,1734.778,1002.186,1785.244C1033.009,1835.71,1059.221,1835.71,1084.767,1835.71C1110.313,1835.71,1135.191,1835.71,1147.631,1835.71L1160.07,1835.71" id="repo-genesis-L_node_fastapi_entry_node_datasets_api_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M927.182,1532.913L940.451,1543.429C953.72,1553.946,980.258,1574.978,1006.634,1585.494C1033.009,1596.01,1059.221,1596.01,1085.26,1596.01C1111.299,1596.01,1137.165,1596.01,1150.098,1596.01L1163.031,1596.01" id="repo-genesis-L_node_fastapi_entry_node_training_api_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M951.48,1474.313L960.7,1469.904C969.919,1465.496,988.358,1456.678,1010.684,1452.269C1033.009,1447.86,1059.221,1447.86,1085.794,1447.86C1112.367,1447.86,1139.301,1447.86,1152.768,1447.86L1166.234,1447.86" id="repo-genesis-L_node_fastapi_entry_node_agents_api_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M919,1474.313L933.633,1459.421C948.266,1444.529,977.531,1414.744,1005.27,1399.852C1033.009,1384.96,1059.221,1384.96,1097.142,1384.96C1135.063,1384.96,1184.691,1384.96,1241.827,1384.96C1298.964,1384.96,1363.607,1384.96,1416.542,1384.96C1469.477,1384.96,1510.703,1384.96,1554.715,1384.96C1598.727,1384.96,1645.523,1384.96,1707.255,1384.96C1768.987,1384.96,1845.654,1384.96,1902.672,1384.96C1959.69,1384.96,1997.06,1384.96,2038.695,1384.96C2080.331,1384.96,2126.232,1384.96,2172.133,1384.96C2218.034,1384.96,2263.935,1384.96,2305.504,1384.96C2347.073,1384.96,2384.31,1384.96,2437.564,1384.96C2490.818,1384.96,2560.089,1384.96,2628.983,1384.96C2697.878,1384.96,2766.396,1384.96,2818.243,1388.434C2870.09,1391.908,2905.267,1398.856,2922.855,1402.33L2940.443,1405.804" id="repo-genesis-L_node_fastapi_entry_node_core_services_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1304.57,1853.188L1325.184,1858.317C1345.797,1863.446,1387.023,1873.703,1428.25,1878.831C1469.477,1883.96,1510.703,1883.96,1551.214,1853.021C1591.724,1822.081,1631.519,1760.203,1651.416,1729.264L1671.314,1698.324" id="repo-genesis-L_node_datasets_api_node_api_auth_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1301.609,1620.177L1322.716,1627.757C1343.823,1635.338,1386.036,1650.499,1427.757,1658.079C1469.477,1665.66,1510.703,1665.66,1534.4,1665.66C1558.096,1665.66,1564.263,1665.66,1567.346,1665.66L1570.43,1665.66" id="repo-genesis-L_node_training_api_node_api_auth_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1298.406,1454.634L1320.047,1456.922C1341.688,1459.21,1384.969,1463.785,1427.223,1466.072C1469.477,1468.36,1510.703,1468.36,1550.854,1495.817C1591.004,1523.274,1630.078,1578.187,1649.615,1605.644L1669.153,1633.101" id="repo-genesis-L_node_agents_api_node_api_auth_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1810.211,1684.958L1828.896,1688.017C1847.581,1691.075,1884.951,1697.193,1922.32,1700.251C1959.69,1703.31,1997.06,1703.31,2038.695,1703.31C2080.331,1703.31,2126.232,1703.31,2172.133,1703.31C2218.034,1703.31,2263.935,1703.31,2305.504,1703.31C2347.073,1703.31,2384.31,1703.31,2437.564,1703.31C2490.818,1703.31,2560.089,1703.31,2628.983,1703.31C2697.878,1703.31,2766.396,1703.31,2832.256,1661.027C2898.116,1618.745,2961.317,1534.179,2992.918,1491.897L3024.519,1449.614" id="repo-genesis-L_node_api_auth_node_core_services_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1810.211,1665.66L1828.896,1665.66C1847.581,1665.66,1884.951,1665.66,1922.32,1665.66C1959.69,1665.66,1997.06,1665.66,2037.925,1438.212C2078.79,1210.764,2123.151,755.868,2145.331,528.42L2167.512,300.971" id="repo-genesis-L_node_api_auth_node_data_entities_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1810.211,1646.362L1828.896,1643.303C1847.581,1640.245,1884.951,1634.127,1922.32,1631.069C1959.69,1628.01,1997.06,1628.01,2038.695,1628.01C2080.331,1628.01,2126.232,1628.01,2172.133,1628.01C2218.034,1628.01,2263.935,1628.01,2305.504,1628.01C2347.073,1628.01,2384.31,1628.01,2436.727,1404.228C2489.144,1180.445,2556.74,732.88,2590.538,509.098L2624.337,285.315" id="repo-genesis-L_node_api_auth_node_db_session_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1304.57,1842.14L1325.184,1844.027C1345.797,1845.913,1387.023,1849.687,1428.25,1851.573C1469.477,1853.46,1510.703,1853.46,1554.715,1853.46C1598.727,1853.46,1645.523,1853.46,1707.255,1853.46C1768.987,1853.46,1845.654,1853.46,1902.672,1853.46C1959.69,1853.46,1997.06,1853.46,2037.556,1747.43C2078.053,1641.399,2121.676,1429.339,2143.488,1323.308L2165.3,1217.278" id="repo-genesis-L_node_datasets_api_node_loaders_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1304.57,1827.288L1325.184,1824.817C1345.797,1822.345,1387.023,1817.403,1428.25,1814.931C1469.477,1812.46,1510.703,1812.46,1554.715,1812.46C1598.727,1812.46,1645.523,1812.46,1707.255,1812.46C1768.987,1812.46,1845.654,1812.46,1902.672,1812.46C1959.69,1812.46,1997.06,1812.46,2037.632,1698.498C2078.204,1584.536,2121.977,1356.612,2143.864,1242.65L2165.751,1128.688" id="repo-genesis-L_node_datasets_api_node_profiling_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1304.57,1812.436L1325.184,1805.606C1345.797,1798.777,1387.023,1785.119,1428.25,1778.289C1469.477,1771.46,1510.703,1771.46,1554.715,1771.46C1598.727,1771.46,1645.523,1771.46,1707.255,1771.46C1768.987,1771.46,1845.654,1771.46,1902.672,1771.46C1959.69,1771.46,1997.06,1771.46,2037.17,1693.853C2077.28,1616.245,2120.13,1461.031,2141.555,1383.423L2162.98,1305.816" id="repo-genesis-L_node_datasets_api_node_cleaning_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1288.307,1806.41L1311.631,1793.752C1334.955,1781.093,1381.602,1755.777,1425.54,1743.118C1469.477,1730.46,1510.703,1730.46,1554.715,1730.46C1598.727,1730.46,1645.523,1730.46,1707.255,1730.46C1768.987,1730.46,1845.654,1730.46,1902.672,1730.46C1959.69,1730.46,1997.06,1730.46,2037.641,1615.398C2078.223,1500.336,2122.016,1270.213,2143.913,1155.151L2165.809,1040.089" id="repo-genesis-L_node_datasets_api_node_eda_engine_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1301.609,1597.693L1322.716,1598.221C1343.823,1598.749,1386.036,1599.804,1427.757,1600.332C1469.477,1600.86,1510.703,1600.86,1554.715,1600.86C1598.727,1600.86,1645.523,1600.86,1707.255,1600.86C1768.987,1600.86,1845.654,1600.86,1902.672,1600.86C1959.69,1600.86,1997.06,1600.86,2036.873,1536.91C2076.686,1472.959,2118.942,1345.059,2140.07,1281.108L2161.198,1217.158" id="repo-genesis-L_node_training_api_node_loaders_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1301.609,1587.11L1322.716,1584.318C1343.823,1581.527,1386.036,1575.943,1427.757,1573.152C1469.477,1570.36,1510.703,1570.36,1554.715,1570.36C1598.727,1570.36,1645.523,1570.36,1707.255,1570.36C1768.987,1570.36,1845.654,1570.36,1902.672,1570.36C1959.69,1570.36,1997.06,1570.36,2038.695,1570.36C2080.331,1570.36,2126.232,1570.36,2172.133,1570.36C2218.034,1570.36,2263.935,1570.36,2305.504,1570.36C2347.073,1570.36,2384.31,1570.36,2435.492,1460.533C2486.673,1350.705,2551.8,1131.05,2584.363,1021.222L2616.926,911.395" id="repo-genesis-L_node_training_api_node_preprocessing_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1301.609,1576.527L1322.716,1570.416C1343.823,1564.305,1386.036,1552.082,1427.757,1545.971C1469.477,1539.86,1510.703,1539.86,1554.715,1539.86C1598.727,1539.86,1645.523,1539.86,1707.255,1539.86C1768.987,1539.86,1845.654,1539.86,1902.672,1539.86C1959.69,1539.86,1997.06,1539.86,2037.69,1418.899C2078.321,1297.939,2122.212,1056.017,2144.157,935.056L2166.103,814.096" id="repo-genesis-L_node_training_api_node_trainer_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1299.896,1566.71L1321.288,1557.152C1342.681,1547.593,1385.465,1528.477,1427.471,1518.918C1469.477,1509.36,1510.703,1509.36,1553.808,1372.001C1596.912,1234.642,1641.894,959.925,1664.385,822.566L1686.876,685.207" id="repo-genesis-L_node_training_api_node_job_manager_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1298.406,1441.086L1320.047,1438.798C1341.688,1436.51,1384.969,1431.935,1427.223,1429.648C1469.477,1427.36,1510.703,1427.36,1553.897,1274.353C1597.091,1121.346,1642.251,815.331,1664.832,662.324L1687.412,509.317" id="repo-genesis-L_node_agents_api_node_orchestrator_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1747.109,505.36L1776.311,520.977C1805.513,536.593,1863.917,567.827,1911.803,583.443C1959.69,599.06,1997.06,599.06,2037.393,691.028C2077.726,782.995,2121.023,966.931,2142.671,1058.899L2164.319,1150.866" id="repo-genesis-L_node_orchestrator_node_loaders_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1774.503,505.36L1799.139,514.143C1823.776,522.927,1873.048,540.493,1916.369,549.277C1959.69,558.06,1997.06,558.06,2037.279,642.098C2077.497,726.135,2120.565,894.21,2142.098,978.248L2163.632,1062.285" id="repo-genesis-L_node_orchestrator_node_profiling_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1795.805,494.507L1816.891,498.266C1837.977,502.025,1880.148,509.542,1919.919,513.301C1959.69,517.06,1997.06,517.06,2037.142,593.168C2077.224,669.276,2120.018,821.493,2141.416,897.601L2162.813,973.709" id="repo-genesis-L_node_orchestrator_node_eda_engine_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1795.805,476.06L1816.891,476.06C1837.977,476.06,1880.148,476.06,1919.919,476.06C1959.69,476.06,1997.06,476.06,2036.215,521.369C2075.369,566.678,2116.309,657.297,2136.779,702.606L2157.249,747.915" id="repo-genesis-L_node_orchestrator_node_trainer_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1795.805,462.337L1816.891,459.541C1837.977,456.745,1880.148,451.152,1919.919,448.356C1959.69,445.56,1997.06,445.56,2038.695,445.56C2080.331,445.56,2126.232,445.56,2172.133,445.56C2218.034,445.56,2263.935,445.56,2305.504,445.56C2347.073,445.56,2384.31,445.56,2437.564,445.56C2490.818,445.56,2560.089,445.56,2628.983,445.56C2697.878,445.56,2766.396,445.56,2835.208,445.56C2904.021,445.56,2973.128,445.56,3027.742,445.56C3082.357,445.56,3122.479,445.56,3158.63,445.56C3194.781,445.56,3226.961,445.56,3258.475,446.459C3289.989,447.358,3320.838,449.157,3336.262,450.056L3351.686,450.955" id="repo-genesis-L_node_orchestrator_node_llm_providers_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1795.805,448.614L1816.891,443.022C1837.977,437.429,1880.148,426.245,1919.919,420.652C1959.69,415.06,1997.06,415.06,2035.842,376.508C2074.623,337.956,2114.817,260.851,2134.913,222.299L2155.01,183.747" id="repo-genesis-L_node_orchestrator_node_report_generator_0" class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1758.389,446.76L1785.711,434.643C1813.033,422.527,1867.677,398.293,1913.683,386.177C1959.69,374.06,1997.06,374.06,2036.269,327.593C2075.478,281.126,2116.527,188.193,2137.051,141.726L2157.575,95.259" id="repo-genesis-L_node_orchestrator_node_drift_monitoring_0" class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M2217.671,810.16L2233.032,820.043C2248.393,829.927,2279.114,849.693,2313.094,859.577C2347.073,869.46,2384.31,869.46,2422.003,869.46C2459.695,869.46,2497.844,869.46,2516.918,869.46L2535.992,869.46" id="repo-genesis-L_node_trainer_node_preprocessing_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M2279.035,780.86L2284.169,780.86C2289.302,780.86,2299.569,780.86,2323.321,780.86C2347.073,780.86,2384.31,780.86,2420.88,780.86C2457.451,780.86,2493.354,780.86,2511.306,780.86L2529.258,780.86" id="repo-genesis-L_node_trainer_node_verification_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M2222.693,751.56L2237.217,743.143C2251.741,734.727,2280.788,717.893,2313.931,709.477C2347.073,701.06,2384.31,701.06,2421.055,701.06C2457.799,701.06,2494.052,701.06,2512.178,701.06L2530.305,701.06" id="repo-genesis-L_node_trainer_node_explainability_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1808.273,661.337L1827.281,662.874C1846.289,664.411,1884.305,667.486,1921.997,669.023C1959.69,670.56,1997.06,670.56,2038.695,670.56C2080.331,670.56,2126.232,670.56,2172.133,670.56C2218.034,670.56,2263.935,670.56,2305.504,670.56C2347.073,670.56,2384.31,670.56,2434.842,606.29C2485.375,542.021,2549.203,413.482,2581.117,349.212L2613.031,284.943" id="repo-genesis-L_node_job_manager_node_db_session_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M1808.273,645.961L1827.281,644.977C1846.289,643.994,1884.305,642.027,1921.997,641.043C1959.69,640.06,1997.06,640.06,2035.894,583.462C2074.728,526.864,2115.026,413.667,2135.175,357.069L2155.324,300.471" id="repo-genesis-L_node_job_manager_node_data_entities_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M2244.383,253.607L2255.292,253.607C2266.201,253.607,2288.018,253.607,2317.546,253.607C2347.073,253.607,2384.31,253.607,2422.066,253.464C2459.823,253.322,2498.099,253.037,2517.237,252.894L2536.375,252.752" id="repo-genesis-L_node_data_entities_node_db_session_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M2718.344,260.934L2737.772,262.872C2757.201,264.81,2796.057,268.685,2849.307,458.775C2902.557,648.864,2970.199,1025.169,3004.02,1213.321L3037.842,1401.473" id="repo-genesis-L_node_db_session_node_core_services_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M2693.873,222.76L2717.38,212.084C2740.887,201.408,2787.9,180.056,2834.131,169.38C2880.361,158.704,2925.807,158.704,2948.531,158.704L2971.254,158.704" id="repo-genesis-L_node_db_session_node_sqlite_store_0" class="edge-thickness-normal edge-pattern-dotted edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+<path d="M3140.102,1425.91L3143.852,1425.91C3147.602,1425.91,3155.102,1425.91,3174.941,1303.102C3194.781,1180.293,3226.961,934.677,3272.329,778.652C3317.697,622.627,3376.254,556.194,3405.532,522.977L3434.81,489.761" id="repo-genesis-L_node_core_services_node_llm_providers_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" marker-end="url(#repo-genesis_flowchart-v2-pointEnd)"/>
+</g>
+<g class="edgeLabels">
+<g class="edgeLabel" transform="translate(291.23546, 2105.8857)">
+<g class="label" transform="translate(-0.05078125, -10.5)">
+<g>
+<rect class="background" x="-58.9296875" y="0" width="117.9609375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">uses</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> dashboard</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(681.9140625, 2009.2600002288818)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-59.3828125" y="0" width="118.859375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">reads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> auth</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> state</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(681.9140625, 2118.359998703003)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-69.1640625" y="0" width="138.421875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">reads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> bearer</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> token</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(681.9140625, 2074.0599994659424)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-43.8046875" y="0" width="87.609375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">calls</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> /api/v1</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(327.19921875, 1988.7600002288818)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-56.7109375" y="0" width="113.421875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">shared</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> page</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> UI</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1085.43359375, 1835.7099990844727)">
+<g class="label" transform="translate(-0.33203125, -10.5)">
+<g>
+<rect class="background" x="-55.8046875" y="0" width="112.2734375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">registers</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> router</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1085.43359375, 1596.0100002288818)">
+<g class="label" transform="translate(-0.33203125, -10.5)">
+<g>
+<rect class="background" x="-55.8046875" y="0" width="112.2734375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">registers</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> router</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1085.43359375, 1447.8600025177002)">
+<g class="label" transform="translate(-0.33203125, -10.5)">
+<g>
+<rect class="background" x="-55.8046875" y="0" width="112.2734375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">registers</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> router</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1922.3203125, 1384.96000289917)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-83.8359375" y="0" width="167.671875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">loads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> settings</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> handlers</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1428.25, 1883.9600009918213)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-70.9453125" y="0" width="141.890625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">uses</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> dependencies</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1428.25, 1665.6600017547607)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-70.9453125" y="0" width="141.890625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">uses</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> dependencies</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1428.25, 1468.3600025177002)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-70.9453125" y="0" width="141.890625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">uses</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> dependencies</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2421.546875, 1703.310001373291)">
+<g class="label" transform="translate(0.00390625, -10.5)">
+<g>
+<rect class="background" x="-76.6484375" y="0" width="153.2890625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">verifies</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> JWT</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> security</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1922.3203125, 1665.6600017547607)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-80.265625" y="0" width="160.53125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">queries</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> users</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> projects</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2172.1328125, 1628.0100021362305)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-45.59375" y="0" width="91.28125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">uses</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> get_db</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1692.3203125, 1853.4600009918213)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-74.0703125" y="0" width="148.234375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">loads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> uploaded</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> data</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1692.3203125, 1812.4600009918213)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-60.2578125" y="0" width="120.515625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">profiles</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> datasets</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1692.3203125, 1771.4600009918213)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-57.140625" y="0" width="114.28125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">cleans</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> versions</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1692.3203125, 1730.4600009918213)">
+<g class="label" transform="translate(-0.1640625, -10.5)">
+<g>
+<rect class="background" x="-36.234375" y="0" width="72.796875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">runs</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> EDA</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1692.3203125, 1600.8600025177002)">
+<g class="label" transform="translate(-0.2734375, -10.5)">
+<g>
+<rect class="background" x="-49.59375" y="0" width="99.734375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">loads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> dataset</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1922.3203125, 1570.3600025177002)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-56.7109375" y="0" width="113.421875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">builds</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> pipelines</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1692.3203125, 1539.8600025177002)">
+<g class="label" transform="translate(0.5, -10.5)">
+<g>
+<rect class="background" x="-50.578125" y="0" width="100.15625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">trains</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> models</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1428.25, 1509.3600025177002)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-101.1796875" y="0" width="202.359375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">dispatches</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> background</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> jobs</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1428.25, 1427.3600025177002)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-57.59375" y="0" width="115.28125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">starts</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> agent</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> run</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1922.3203125, 599.0600128173828)">
+<g class="label" transform="translate(-0.2734375, -10.5)">
+<g>
+<rect class="background" x="-85.1796875" y="0" width="170.90625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">loads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> parquet</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> snapshot</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1922.3203125, 558.0600128173828)">
+<g class="label" transform="translate(-0.2734375, -10.5)">
+<g>
+<rect class="background" x="-56.2578125" y="0" width="113.0625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">profiles</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> dataset</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1922.3203125, 517.0600128173828)">
+<g class="label" transform="translate(-0.1640625, -10.5)">
+<g>
+<rect class="background" x="-36.234375" y="0" width="72.796875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">runs</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> EDA</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1922.3203125, 476.0600128173828)">
+<g class="label" transform="translate(0.5, -10.5)">
+<g>
+<rect class="background" x="-65.6953125" y="0" width="130.390625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">trains</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> verifies</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2629.359375, 445.5600128173828)">
+<g class="label" transform="translate(-0.3359375, -10.5)">
+<g>
+<rect class="background" x="-75.8125" y="0" width="152.296875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">selects</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> LLM</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> provider</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1922.3203125, 415.0600128173828)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-55.359375" y="0" width="110.71875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">exports</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> reports</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1922.3203125, 374.0600128173828)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-74.4921875" y="0" width="149.078125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">proposes</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> monitoring</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2421.546875, 869.4600105285645)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-74.046875" y="0" width="148.09375" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">fits</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> column</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> pipelines</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2421.546875, 780.8600120544434)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-57.1484375" y="0" width="114.390625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">checks</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> leakage</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2421.546875, 701.0600128173828)">
+<g class="label" transform="translate(-0.1640625, -10.5)">
+<g>
+<rect class="background" x="-60.6953125" y="0" width="121.71875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">computes</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> SHAP</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2172.1328125, 670.5600128173828)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-62.03125" y="0" width="124.15625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">persists</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> job</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> state</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(1922.3203125, 640.0600128173828)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-89.609375" y="0" width="179.21875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">records</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> background</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> jobs</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2421.546875, 253.60667419433594)">
+<g class="label" transform="translate(-0.046875, -10.5)">
+<g>
+<rect class="background" x="-89.1640625" y="0" width="178.421875" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">inherits</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> declarative</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Base</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2834.9140625, 272.5600128173828)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-86.953125" y="0" width="173.90625" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">reads</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> database</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> settings</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(2834.9140625, 158.7038516998291)">
+<g class="label" transform="translate(-0.05078125, -10.5)">
+<g>
+<rect class="background" x="-60.703125" y="0" width="121.5078125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">connects</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> SQLite</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="edgeLabel" transform="translate(3226.92543, 934.94772)">
+<g class="label" transform="translate(0, -10.5)">
+<g>
+<rect class="background" x="-74.0390625" y="0" width="148.078125" height="21"/>
+<text y="-10.1" text-anchor="middle"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">configures</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> providers</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+<g class="nodes">
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/frontend/src/App.tsx" target="_blank" rel="noopener noreferrer" aria-label="View frontend/src/App.tsx on GitHub">
+<title>View frontend/src/App.tsx on GitHub</title>
+<g class="node default toneBlue" id="repo-genesis-flowchart-node_frontend_app-0" transform="translate(499.44140625, 2009.2600002288818)">
+<rect class="basic label-container" x="-90.76171875" y="-29.299999237060547" width="181.5234375" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">React</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> App</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Routing</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[App.tsx]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/frontend/src/services/api.ts" target="_blank" rel="noopener noreferrer" aria-label="View frontend/src/services/api.ts on GitHub">
+<title>View frontend/src/services/api.ts on GitHub</title>
+<g class="node default toneBlue" id="repo-genesis-flowchart-node_api_client-1" transform="translate(499.44140625, 2097.859998703003)">
+<rect class="basic label-container" x="-60.3515625" y="-29.299999237060547" width="120.703125" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">API</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Client</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[api.ts]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/frontend/src/stores/appStore.ts" target="_blank" rel="noopener noreferrer" aria-label="View frontend/src/stores/appStore.ts on GitHub">
+<title>View frontend/src/stores/appStore.ts on GitHub</title>
+<g class="node default toneBlue" id="repo-genesis-flowchart-node_app_store-2" transform="translate(890.2109375, 2096.8633365631104)">
+<rect class="basic label-container" x="-93.43359375" y="-29.299999237060547" width="186.8671875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Frontend</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> App</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Store</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[appStore.ts]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/frontend/src/components/common/UI.tsx" target="_blank" rel="noopener noreferrer" aria-label="View frontend/src/components/common/UI.tsx on GitHub">
+<title>View frontend/src/components/common/UI.tsx on GitHub</title>
+<g class="node default toneBlue" id="repo-genesis-flowchart-node_common_ui-3" transform="translate(138.109375, 1988.7600002288818)">
+<rect class="basic label-container" x="-107.609375" y="-29.299999237060547" width="215.21875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Shared</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> UI</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Components</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[UI.tsx]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/main.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/main.py on GitHub">
+<title>View backend/app/main.py on GitHub</title>
+<g class="node default toneAmber" id="repo-genesis-flowchart-node_fastapi_entry-4" transform="translate(890.2109375, 1503.6133403778076)">
+<rect class="basic label-container" x="-94.0859375" y="-29.299999237060547" width="188.171875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">FastAPI</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Entry</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Point</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[main.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/api/v1/datasets.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/api/v1/datasets.py on GitHub">
+<title>View backend/app/api/v1/datasets.py on GitHub</title>
+<g class="node default toneAmber" id="repo-genesis-flowchart-node_datasets_api-5" transform="translate(1234.3203125, 1835.7099990844727)">
+<rect class="basic label-container" x="-70.25" y="-29.299999237060547" width="140.5" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Datasets</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> API</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[datasets.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/api/v1/training.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/api/v1/training.py on GitHub">
+<title>View backend/app/api/v1/training.py on GitHub</title>
+<g class="node default toneAmber" id="repo-genesis-flowchart-node_training_api-6" transform="translate(1234.3203125, 1596.0100002288818)">
+<rect class="basic label-container" x="-67.2890625" y="-29.299999237060547" width="134.578125" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Training</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> API</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[training.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/api/v1/agents.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/api/v1/agents.py on GitHub">
+<title>View backend/app/api/v1/agents.py on GitHub</title>
+<g class="node default toneAmber" id="repo-genesis-flowchart-node_agents_api-7" transform="translate(1234.3203125, 1447.8600025177002)">
+<rect class="basic label-container" x="-64.0859375" y="-29.299999237060547" width="128.171875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Agents</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> API</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[agents.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/api/deps.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/api/deps.py on GitHub">
+<title>View backend/app/api/deps.py on GitHub</title>
+<g class="node default toneAmber" id="repo-genesis-flowchart-node_api_auth-8" transform="translate(1692.3203125, 1665.6600017547607)">
+<rect class="basic label-container" x="-117.890625" y="-29.299999237060547" width="235.78125" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Auth</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Ownership</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Deps</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[deps.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/tree/main/backend/app/core" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/core on GitHub">
+<title>View backend/app/core on GitHub</title>
+<g class="node default toneAmber" id="repo-genesis-flowchart-node_core_services-9" transform="translate(3042.234375, 1425.9100017547607)">
+<rect class="basic label-container" x="-97.8671875" y="-20.5" width="195.734375" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Core</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Security</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Config</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/data_engine/loaders.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/data_engine/loaders.py on GitHub">
+<title>View backend/app/data_engine/loaders.py on GitHub</title>
+<g class="node default toneMint" id="repo-genesis-flowchart-node_loaders-10" transform="translate(2172.1328125, 1184.0600051879883)">
+<rect class="basic label-container" x="-72.03125" y="-29.299999237060547" width="144.0625" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Data</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Loaders</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[loaders.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/data_engine/profiling.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/data_engine/profiling.py on GitHub">
+<title>View backend/app/data_engine/profiling.py on GitHub</title>
+<g class="node default toneMint" id="repo-genesis-flowchart-node_profiling-11" transform="translate(2172.1328125, 1095.4600067138672)">
+<rect class="basic label-container" x="-103.203125" y="-29.299999237060547" width="206.40625" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Profiling</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Quality</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Score</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[profiling.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/data_engine/cleaning.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/data_engine/cleaning.py on GitHub">
+<title>View backend/app/data_engine/cleaning.py on GitHub</title>
+<g class="node default toneMint" id="repo-genesis-flowchart-node_cleaning-12" transform="translate(2172.1328125, 1272.6600036621094)">
+<rect class="basic label-container" x="-115.203125" y="-29.299999237060547" width="230.40625" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Non-Destructive</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Cleaning</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[cleaning.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/data_engine/eda.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/data_engine/eda.py on GitHub">
+<title>View backend/app/data_engine/eda.py on GitHub</title>
+<g class="node default toneMint" id="repo-genesis-flowchart-node_eda_engine-13" transform="translate(2172.1328125, 1006.8600082397461)">
+<rect class="basic label-container" x="-67.19140625" y="-29.299999237060547" width="134.3828125" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">EDA</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Engine</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[eda.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/ml_engine/preprocessing.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/ml_engine/preprocessing.py on GitHub">
+<title>View backend/app/ml_engine/preprocessing.py on GitHub</title>
+<g class="node default toneRose" id="repo-genesis-flowchart-node_preprocessing-14" transform="translate(2629.359375, 869.4600105285645)">
+<rect class="basic label-container" x="-89.3671875" y="-38.099998474121094" width="178.734375" height="76.19999694824219"/>
+<g class="label" transform="translate(0, -26.099998474121094)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Leakage-Free</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Preprocessing</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="2.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[preprocessing.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/ml_engine/trainer.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/ml_engine/trainer.py on GitHub">
+<title>View backend/app/ml_engine/trainer.py on GitHub</title>
+<g class="node default toneRose" id="repo-genesis-flowchart-node_trainer-15" transform="translate(2172.1328125, 780.8600120544434)">
+<rect class="basic label-container" x="-106.90234375" y="-29.299999237060547" width="213.8046875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">ML</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> AutoML</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Trainer</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[trainer.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/ml_engine/leakage_detection.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/ml_engine/leakage_detection.py on GitHub">
+<title>View backend/app/ml_engine/leakage_detection.py on GitHub</title>
+<g class="node default toneRose" id="repo-genesis-flowchart-node_verification-16" transform="translate(2629.359375, 780.8600120544434)">
+<rect class="basic label-container" x="-96.1015625" y="-20.5" width="192.203125" height="41"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Leakage</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Verification</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/ml_engine/explainability.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/ml_engine/explainability.py on GitHub">
+<title>View backend/app/ml_engine/explainability.py on GitHub</title>
+<g class="node default toneRose" id="repo-genesis-flowchart-node_explainability-17" transform="translate(2629.359375, 701.0600128173828)">
+<rect class="basic label-container" x="-95.0546875" y="-29.299999237060547" width="190.109375" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">SHAP</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Explainability</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[explainability.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/agents/orchestrator.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/agents/orchestrator.py on GitHub">
+<title>View backend/app/agents/orchestrator.py on GitHub</title>
+<g class="node default toneRose" id="repo-genesis-flowchart-node_orchestrator-18" transform="translate(1692.3203125, 476.0600128173828)">
+<rect class="basic label-container" x="-103.484375" y="-29.299999237060547" width="206.96875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">13-Agent</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Orchestrator</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[orchestrator.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/workers/job_manager.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/workers/job_manager.py on GitHub">
+<title>View backend/app/workers/job_manager.py on GitHub</title>
+<g class="node default toneRose" id="repo-genesis-flowchart-node_job_manager-19" transform="translate(1692.3203125, 651.9600124359131)">
+<rect class="basic label-container" x="-115.953125" y="-29.299999237060547" width="231.90625" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Background</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Job</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Manager</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[job_manager.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/llm/providers.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/llm/providers.py on GitHub">
+<title>View backend/app/llm/providers.py on GitHub</title>
+<g class="node default toneRose" id="repo-genesis-flowchart-node_llm_providers-20" transform="translate(3463.28125, 457.4600124359131)">
+<rect class="basic label-container" x="-107.6015625" y="-29.299999237060547" width="215.203125" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Optional</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> LLM</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Providers</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[providers.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/database/session.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/database/session.py on GitHub">
+<title>View backend/app/database/session.py on GitHub</title>
+<g class="node default toneIndigo" id="repo-genesis-flowchart-node_db_session-21" transform="translate(2629.359375, 252.0600128173828)">
+<rect class="basic label-container" x="-88.984375" y="-29.299999237060547" width="177.96875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Database</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Session</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[session.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/models/entities.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/models/entities.py on GitHub">
+<title>View backend/app/models/entities.py on GitHub</title>
+<g class="node default toneIndigo" id="repo-genesis-flowchart-node_data_entities-22" transform="translate(2172.1328125, 253.60667419433594)">
+<path d="M0,13.404452690166975 a72.25,13.404452690166975 0,0,0 144.5,0 a72.25,13.404452690166975 0,0,0 -144.5,0 l0,60.00445116428807 a72.25,13.404452690166975 0,0,0 144.5,0 l0,-60.00445116428807" class="basic label-container outer-path" transform="translate(-72.25, -43.40667827231101)"/>
+<g class="label" transform="translate(0, -11.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">ORM</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Data</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Entities</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[entities.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<g class="node default toneIndigo" id="repo-genesis-flowchart-node_sqlite_store-23" transform="translate(3042.234375, 158.7038516998291)">
+<path d="M0,12.932542914894258 a66.98046875,12.932542914894258 0,0,0 133.9609375,0 a66.98046875,12.932542914894258 0,0,0 -133.9609375,0 l0,41.932542914894256 a66.98046875,12.932542914894258 0,0,0 133.9609375,0 l0,-41.932542914894256" class="basic label-container outer-path" transform="translate(-66.98046875, -33.898814372341384)"/>
+<g class="label" transform="translate(-0.05078125, -2.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">SQLite</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Database</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/monitoring/drift.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/monitoring/drift.py on GitHub">
+<title>View backend/app/monitoring/drift.py on GitHub</title>
+<g class="node default toneIndigo" id="repo-genesis-flowchart-node_drift_monitoring-24" transform="translate(2172.1328125, 62.29999923706055)">
+<rect class="basic label-container" x="-78.2890625" y="-29.299999237060547" width="156.578125" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Drift</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Monitoring</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[drift.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<a href="https://github.com/gyana07-prog/genesis-autonomous-ai-data-scientist/blob/main/backend/app/reporting/generator.py" target="_blank" rel="noopener noreferrer" aria-label="View backend/app/reporting/generator.py on GitHub">
+<title>View backend/app/reporting/generator.py on GitHub</title>
+<g class="node default toneIndigo" id="repo-genesis-flowchart-node_report_generator-25" transform="translate(2172.1328125, 150.89999771118164)">
+<rect class="basic label-container" x="-86.59375" y="-29.299999237060547" width="173.1875" height="58.599998474121094"/>
+<g class="label" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Report</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Generator</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">[generator.py]</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</a>
+<g class="node default toneIndigo" id="repo-genesis-flowchart-node_user_actor-26" transform="translate(138.109375, 2241.392810821533)">
+<circle class="basic label-container" r="55.6328125" cx="0" cy="0"/>
+<g class="label" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background"/>
+<text y="-10.1"><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Data</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> Scientist</tspan></tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs/>
+<defs/>
+</svg>

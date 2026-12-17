@@ -1,0 +1,37 @@
+# Installed packages and the Windows portable runtime
+node_modules
+/env/*
+!/env/activate.cmd
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Build output, test reports and caches
+dist/
+dist-ssr/
+.vite/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+.eslintcache
+.npm/
+*.log
+
+# Local hosting, editor and OS files
+.vercel/
+.netlify/
+/.github/modernize/.runtime/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
